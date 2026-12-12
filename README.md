@@ -1,9 +1,89 @@
+<div align="center">
+
+<img src="assets/banner.jpg" alt="Imperio" width="100%">
+
 # Imperio
 
-Automatische Updates für den Imperio Minecraft-Launcher.
+**Der Minecraft-Launcher, der deine Mods automatisch an jede Version anpasst – mit eigenem Client im Spiel, über 50 Designs und Datenschutz an erster Stelle.**
 
-Hier liegen ausschließlich die fertigen Installer und die Datei `latest.json` – **kein Quellcode.**
+**Deutsch** · [English](README.en.md)
 
-Imperio ist proprietär. © 2026 Fabian Korte, alle Rechte vorbehalten. Reverse Engineering und jede Nutzung durch künstliche Intelligenz sind untersagt.
+[![Version](https://img.shields.io/github/v/release/FabianKorte/imperio?label=Version&color=e0182d&style=flat-square)](https://github.com/FabianKorte/imperio/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/FabianKorte/imperio/total?label=Downloads&color=e0182d&style=flat-square)](https://github.com/FabianKorte/imperio/releases)
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-e0182d?style=flat-square&logo=windows)
+![Fabric](https://img.shields.io/badge/Mod--Loader-Fabric-e0182d?style=flat-square)
+[![Lizenz](https://img.shields.io/badge/Lizenz-propriet%C3%A4r-8b0000?style=flat-square)](LICENSE.txt)
 
-Neueste Version: siehe **Releases**.
+<br>
+
+[![⬇ Imperio herunterladen](https://img.shields.io/badge/⬇%20%20Imperio%20herunterladen-e0182d?style=for-the-badge)](https://github.com/FabianKorte/imperio/releases/latest)
+
+</div>
+
+---
+
+## ✨ Was ist Imperio?
+
+Imperio ist ein moderner Minecraft-Launcher für Windows mit eigenem Client im Spiel. Du wählst deine Mods einmal aus – beim Wechsel der Minecraft-Version sucht Imperio für jeden Mod automatisch die passende Datei, ergänzt Voraussetzungen und pausiert, was es noch nicht gibt. Dazu ein dunkles Glasdesign, das sich komplett einfärben lässt, und Schutzfunktionen für deine Privatsphäre.
+
+## 🚀 Funktionen
+
+- **🔄 Automatische Mod-Anpassung** – Beim Versionswechsel wird jeder Mod auf die passende Fassung gebracht, Abhängigkeiten inklusive. Kein Suchen und Austauschen von Hand mehr.
+- **📦 Mods, Ressourcenpakete & Shader über Modrinth** – Direkt im Launcher suchen und installieren. Ressourcenpakete werden beim Spielstart automatisch eingeschaltet.
+- **🎮 Imperio-Client im Spiel** – FPS, Koordinaten, Tastenanzeige, Ping, Zoom, volle Helligkeit, Rüstung und vieles mehr (rechte Umschalttaste).
+- **🎨 Über 50 Designs, frei einfärbbar** – Jedes Design lässt sich mit einem Regler beliebig umfärben, dazu Farbverläufe und verschiedene Knopfstile. Alles anpassbar.
+- **⚡ Leistung & Java** – Grafikstufen für mehr FPS, Java-Optionen automatisch einsetzen lassen – jede mit Erklärung – und geprüfte Mods wie Sodium für flüssigeres Spielen.
+- **🔎 Fehlersuche** – Erklärt Abstürze in Klartext, nennt die beteiligte Mod und zeigt das Protokoll mit Filter.
+- **🔒 Datenschutz** – Server können deine Mods und Tastenbelegung nicht auslesen und nicht auf dein Heimnetz zugreifen. Pro Mod einstellbar, keine Telemetrie.
+- **🚀 Direktstart** – Einmal anmelden, direkt spielen – ohne Umweg über den offiziellen Launcher.
+- **⬆️ Automatische Updates** – Imperio prüft von selbst und bietet neue Versionen mit einem Klick an.
+
+## 📸 Blick hinein
+
+<div align="center">
+
+<img src="assets/launcher.jpg" alt="Launcher" width="85%">
+
+<br><br>
+
+<table>
+<tr>
+<td><img src="assets/designs.jpg" alt="Über 50 Designs, frei einfärbbar"></td>
+<td><img src="assets/ingame.jpg" alt="Imperio-Client im Spiel"></td>
+</tr>
+<tr>
+<td align="center"><b>Über 50 Designs – beliebig einfärbbar</b></td>
+<td align="center"><b>Der Imperio-Client im Spiel</b></td>
+</tr>
+</table>
+
+</div>
+
+## ⬇️ Installation
+
+1. Lade die neueste Version herunter: **[Imperio-Setup](https://github.com/FabianKorte/imperio/releases/latest)**.
+2. Starte den Installer. Wähle **„Für alle Benutzer"**, wenn du gefragt wirst.
+3. Schließe vorher Minecraft und einen eventuell laufenden Launcher.
+4. Fertig – ab jetzt aktualisiert sich Imperio von selbst.
+
+## 🔄 Updates
+
+Imperio meldet sich automatisch, wenn es eine neue Version gibt, und installiert sie auf Knopfdruck. Deine Profile und Einstellungen bleiben erhalten.
+
+## 💻 Systemvoraussetzungen
+
+- Windows 10 oder 11
+- Ein Minecraft-Java-Konto
+- Java wird bei Bedarf automatisch heruntergeladen – du musst nichts vorbereiten.
+
+## 📜 Lizenz
+
+Imperio ist **proprietär**. © 2026 Fabian Korte, alle Rechte vorbehalten. Es ist keine Open-Source-Software. Verändern, Weiterverkaufen, Reverse Engineering (Dekompilieren, Entschleiern, Code auslesen) sowie jede Verwendung, Analyse oder Nachbildung durch künstliche Intelligenz oder automatisierte Systeme sind nicht gestattet. Eine Erlaubnis dafür wird niemandem erteilt. Es gelten allein die Bedingungen in **[LICENSE.txt](LICENSE.txt)**.
+
+<div align="center">
+
+<br>
+
+Entwickelt von **Fabian Korte**
+
+</div>
