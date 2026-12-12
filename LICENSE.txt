@@ -1,0 +1,94 @@
+Imperio – Lizenz- und Nutzungsbedingungen
+Copyright © 2026 Fabian Korte. Alle Rechte vorbehalten.
+
+Diese Software („Imperio“) samt ihres Quellcodes, ihres übersetzten und
+verschleierten Programmcodes, ihrer Mod-Dateien, Texte, Grafiken, des Namens
+„Imperio“, des FK-Zeichens, des Schriftzugs „Fabian Korte“ und aller Designs
+ist geistiges Eigentum von Fabian Korte und urheberrechtlich geschützt.
+
+Es wird KEINE Open-Source-Lizenz gewährt. Es gelten ausschließlich die folgenden
+Bedingungen. Mit dem Herunterladen, Installieren oder Verwenden von Imperio
+stimmst du ihnen zu. Stimmst du nicht zu, benutze die Software nicht.
+
+Der Urheber erteilt niemandem – ausnahmslos keiner Person, keinem Unternehmen und
+keinem automatisierten System – die Erlaubnis, an Imperio zu arbeiten, es zu
+verändern, zurückzuentwickeln, zu analysieren oder nachzubauen. Imperio wird
+weder jetzt noch in Zukunft zur Bearbeitung durch Dritte freigegeben. Entsprechende
+Anfragen werden nicht beantwortet und gelten als abgelehnt.
+
+
+1. Erlaubt ist
+
+   a) Imperio unverändert herunterzuladen, zu installieren und privat zum
+      Spielen von Minecraft zu verwenden.
+   b) Imperio in der unveränderten Originaldatei an Freunde weiterzugeben, solange
+      diese Lizenz unverändert beiliegt und keine Gegenleistung verlangt wird.
+
+
+2. Ausdrücklich NICHT erlaubt ist (und eine Erlaubnis dafür wird nicht erteilt)
+
+   a) die Software oder Teile davon zu verändern, zu bearbeiten, zu übersetzen
+      oder abgeleitete Werke daraus zu erstellen;
+   b) die Software zurückzuentwickeln, zu dekompilieren, zu disassemblieren, zu
+      entschleiern, den Programmcode oder die Programmlogik auszulesen,
+      offenzulegen, zu analysieren oder auf andere Weise in eine vom Menschen
+      lesbare Form zu bringen;
+   c) die technischen Schutzmaßnahmen (z. B. die Verschleierung) zu umgehen, zu
+      entfernen oder unwirksam zu machen;
+   d) die Software ganz oder teilweise nachzubauen, nachzuahmen oder ihre
+      Funktionen in anderer Software nachzubilden;
+   e) die Software zu verkaufen, zu vermieten, unterzulizenzieren oder
+      kommerziell zu verwerten;
+   f) Urheber-, Marken- oder Eigentumshinweise zu entfernen oder zu verändern.
+
+
+3. Künstliche Intelligenz und automatisierte Systeme
+
+   Zusätzlich und ausdrücklich ist UNTERSAGT:
+
+   a) die Software, ihren Quell- oder Programmcode, ihre Struktur, ihre Texte,
+      Grafiken oder ihr Verhalten als Eingabe, Trainings-, Lern- oder
+      Referenzdaten für Systeme der künstlichen Intelligenz oder des maschinellen
+      Lernens zu verwenden;
+   b) KI-, Modell- oder automatisierte Werkzeuge einzusetzen, um die Software zu
+      analysieren, zu dekompilieren, zu entschleiern, ihren Code zu extrahieren,
+      zu rekonstruieren oder nachzubilden;
+   c) mit Hilfe solcher Werkzeuge abgeleitete, gleichartige oder konkurrierende
+      Software ganz oder teilweise auf Grundlage von Imperio zu erzeugen.
+
+   Jede Bearbeitung, Analyse oder Nachbildung von Imperio durch künstliche
+   Intelligenz oder automatisierte Systeme ist nicht gestattet. Eine Erlaubnis
+   hierfür wird nicht erteilt.
+
+
+4. Inhalte Dritter
+
+   Imperio kann mit Mods, Ressourcenpaketen oder Shadern Dritter zusammenarbeiten.
+   Diese unterliegen ihren eigenen Lizenzen und sind nicht Gegenstand dieser
+   Lizenz. Sie werden nicht mit Imperio ausgeliefert. Design-Pakete Dritter (etwa
+   solche unter „Alle Rechte vorbehalten“) bleiben Eigentum ihrer jeweiligen
+   Urheber.
+
+
+5. Keine Gewährleistung
+
+   Die Software wird „wie besehen“ bereitgestellt, ohne jede ausdrückliche oder
+   stillschweigende Gewährleistung. Der Urheber haftet nicht für Schäden, die aus
+   der Nutzung oder Nichtnutzbarkeit der Software entstehen, soweit gesetzlich
+   zulässig.
+
+
+6. Beendigung
+
+   Bei einem Verstoß gegen diese Bedingungen erlöschen die unter Ziffer 1
+   gewährten Rechte sofort und ohne weitere Mitteilung. Die Software ist dann zu
+   löschen.
+
+
+7. Rechtswahl
+
+   Es gilt das Recht der Bundesrepublik Deutschland.
+
+
+Es werden keine Ausnahmen und keine gesonderten Erlaubnisse erteilt. Alle Rechte
+verbleiben dauerhaft und ausschließlich bei Fabian Korte.
