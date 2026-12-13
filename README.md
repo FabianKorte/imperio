@@ -30,7 +30,12 @@ Imperio ist ein moderner Minecraft-Launcher für Windows mit eigenem Client im S
 
 - **Automatische Mod-Anpassung** – Beim Versionswechsel wird jeder Mod auf die passende Fassung gebracht, Abhängigkeiten inklusive. Kein Suchen und Austauschen von Hand mehr.
 - **Mods, Ressourcenpakete & Shader über Modrinth** – Direkt im Launcher suchen und installieren. Ressourcenpakete werden beim Spielstart automatisch eingeschaltet.
-- **Imperio-Client im Spiel** – FPS, Koordinaten, Tastenanzeige, Ping, Zoom, volle Helligkeit, Rüstung und vieles mehr (rechte Umschalttaste).
+- **Imperio-Client im Spiel** – Ein übersichtliches Menü mit Reitern (rechte Umschalttaste): Anzeigen für FPS, Koordinaten, Tastenanzeige, Ping, Rüstung und mehr, Zoom, volle Helligkeit, Chat-Tabs und Chat-Designs. Jede Einstellung ist erklärt und fein einstellbar.
+- **Eigene Texturen im Spiel** – Herzen, Hunger, Totem, Fadenkreuz und jeden Gegenstand direkt im Spiel ändern: malen, fertige Vorlagen (z. B. Hardcore-Herzen oder Äpfel statt Keulen) und Filter für Farbton, Sättigung und Helligkeit. Wirkt sofort, ohne Ressourcenpaket und ohne Neuladen.
+- **Hunger-Infos** – Sättigung, Vorschau beim Essen, Erschöpfung und Nährwerte im Tooltip, jedes einzeln schaltbar. Mit AppleSkin zeigt Imperio nichts doppelt, eigene Hungerbilder funktionieren trotzdem.
+- **„Läuft gerade“** – Die Musik von deinem PC (Spotify, Browser …) im Spiel, mit Cover, Fortschritt und Knöpfen für Pause und Weiter, in mehreren Designs.
+- **Discord-Status** – Zeigt Freunden, dass du Imperio spielst. Was sie sehen, stellst du selbst ein, mit Streamer-Modus.
+- **Schimmer und Ressourcenpakete** – Eigene Muster für den Verzauberungs-Glanz (z. B. Endportal und Netherportal) und Ressourcenpakete, die im Hintergrund laden – ohne Ladebildschirm.
 - **Über 50 Designs, frei einfärbbar** – Jedes Design lässt sich mit einem Regler beliebig umfärben, dazu Farbverläufe und verschiedene Knopfstile. Alles anpassbar.
 - **Leistung & Java** – Grafikstufen für mehr FPS, Java-Optionen automatisch einsetzen lassen – jede mit Erklärung – und geprüfte Mods wie Sodium für flüssigeres Spielen.
 - **Fehlersuche** – Erklärt Abstürze in Klartext, nennt die beteiligte Mod und zeigt das Protokoll mit Filter.
@@ -79,9 +84,13 @@ Imperio meldet sich automatisch, wenn es eine neue Version gibt, und installiert
 - Ein Minecraft-Java-Konto
 - Java wird bei Bedarf automatisch heruntergeladen – du musst nichts vorbereiten.
 
+## Fair Play
+
+Imperio ist **kein Cheat-Client**. Cheaten mit Imperio ist streng verboten – dazu zählen unter anderem Kampf- und Bewegungs-Cheats, X-Ray, ESP, Autoclicker, Bots und Makros sowie das Verbergen von Cheats vor Servern. Die Regeln jedes Servers gehen immer vor: Ist dort eine Funktion verboten, wird sie nicht benutzt. Wer gegen diese Regeln verstößt, verliert sofort das Recht, Imperio zu verwenden. Beim ersten Start muss jeder der **[EULA](EULA.md)** zustimmen.
+
 ## Lizenz
 
-Imperio ist **proprietär**. © 2026 Fabian Korte, alle Rechte vorbehalten. Es ist keine Open-Source-Software. Verändern, Weiterverkaufen, Reverse Engineering (Dekompilieren, Entschleiern, Code auslesen) sowie jede Verwendung, Analyse oder Nachbildung durch künstliche Intelligenz oder automatisierte Systeme sind nicht gestattet. Eine Erlaubnis dafür wird niemandem erteilt. Es gelten allein die Bedingungen in **[LICENSE.txt](LICENSE.txt)**.
+Imperio ist **proprietär**. © 2026 Fabian Korte, alle Rechte vorbehalten. Es ist keine Open-Source-Software. Verändern, Weiterverkaufen, Reverse Engineering (Dekompilieren, Entschleiern, Code auslesen) sowie jede Verwendung, Analyse oder Nachbildung durch künstliche Intelligenz oder automatisierte Systeme sind nicht gestattet. Eine Erlaubnis dafür wird niemandem erteilt. Es gelten allein die Bedingungen in **[LICENSE.txt](LICENSE.txt)** und der **[EULA](EULA.md)**.
 
 Open-Source-Bausteine anderer Projekte stehen unter ihren eigenen Lizenzen: **[Drittanbieter-Hinweise](THIRD-PARTY-NOTICES.md)**.
 
