@@ -29,11 +29,15 @@ Imperio verbindet sich nur mit den Diensten, die zum Spielen nötig sind. Dabei 
 | GitHub (github.com) | Nach Updates für Imperio suchen |
 | Prism Launcher (prismlauncher.org) | nur, wenn du Prism nutzt |
 | Minecraft-Server | nur die Server, die du selbst betrittst |
+| mc-heads.net | nur wenn du im Client „Discord › Dein Kopf“ einschaltest (Standard: aus): Discord lädt dort das Bild deines Minecraft-Kopfes; der Dienst erfährt dafür deinen Spielernamen |
 
 ## Im Spiel
 
 - Die Minecraft-Telemetrie (Nutzungsdaten an Mojang) blockiert der Imperio-Client standardmäßig. Du kannst das in den Client-Einstellungen ändern.
 - Imperio schickt aus dem Spiel nichts an eigene Server – es gibt keine.
+- **Discord-Status** (abschaltbar): Läuft die Discord-App auf deinem PC, zeigt der Client dort, dass du Imperio spielst. Die Daten gehen nur an die Discord-App auf deinem PC und von dort an Discord. Was Freunde sehen (Welt, Spielerzahl, Server-Adresse, Kopf, eigener Knopf), stellst du einzeln ein. Der Streamer-Modus verbirgt Adresse und Kopf immer.
+- **„Läuft gerade“** (Standard: aus): Der Client liest Titel, Künstler, Fortschritt und Cover der Musik, die auf deinem PC spielt, aus der Medienanzeige von Windows (unter Linux über playerctl). Das bleibt auf deinem PC; nichts davon geht ins Internet.
+- **Eigene Texturen** speichert der Client nur auf deinem PC im Spielordner unter `imperio-textures`.
 
 ## Löschen
 
@@ -78,11 +82,15 @@ Imperio only connects to the services needed to play. Each service technically s
 | GitHub (github.com) | Checking for Imperio updates |
 | Prism Launcher (prismlauncher.org) | only if you use Prism |
 | Minecraft servers | only the servers you join yourself |
+| mc-heads.net | only if you turn on "Discord › Your head" in the client (default: off): Discord loads the picture of your Minecraft head from there; the service learns your player name for that |
 
 ## In game
 
 - The Imperio client blocks Minecraft telemetry (usage data sent to Mojang) by default. You can change this in the client settings.
 - Imperio sends nothing from the game to servers of its own – there are none.
+- **Discord status** (can be turned off): If the Discord app runs on your PC, the client shows there that you play Imperio. The data only goes to the Discord app on your PC and from there to Discord. You choose what friends see (world, player count, server address, head, custom button). Streamer mode always hides address and head.
+- **"Now playing"** (default: off): The client reads title, artist, progress and cover of the music playing on your PC from the Windows media controls (on Linux via playerctl). It stays on your PC; nothing of it goes to the internet.
+- **Custom textures** are only stored on your PC in the game folder under `imperio-textures`.
 
 ## Deleting
 
