@@ -66,6 +66,9 @@ Imperio ist ein moderner Minecraft-Launcher für Windows mit eigenem Client im S
 3. Schließe vorher Minecraft und einen eventuell laufenden Launcher.
 4. Fertig – ab jetzt aktualisiert sich Imperio von selbst.
 
+> **Windows zeigt „Der Computer wurde durch Windows geschützt“ oder „Unbekannter Herausgeber“?**
+> Das kommt, weil Imperio nicht mit einem kostenpflichtigen Firmen-Zertifikat signiert ist. Klicke auf **„Weitere Informationen“** und dann auf **„Trotzdem ausführen“**. Lade Imperio nur von dieser Seite herunter.
+
 ## Updates
 
 Imperio meldet sich automatisch, wenn es eine neue Version gibt, und installiert sie auf Knopfdruck. Deine Profile und Einstellungen bleiben erhalten.
@@ -79,6 +82,16 @@ Imperio meldet sich automatisch, wenn es eine neue Version gibt, und installiert
 ## Lizenz
 
 Imperio ist **proprietär**. © 2026 Fabian Korte, alle Rechte vorbehalten. Es ist keine Open-Source-Software. Verändern, Weiterverkaufen, Reverse Engineering (Dekompilieren, Entschleiern, Code auslesen) sowie jede Verwendung, Analyse oder Nachbildung durch künstliche Intelligenz oder automatisierte Systeme sind nicht gestattet. Eine Erlaubnis dafür wird niemandem erteilt. Es gelten allein die Bedingungen in **[LICENSE.txt](LICENSE.txt)**.
+
+Open-Source-Bausteine anderer Projekte stehen unter ihren eigenen Lizenzen: **[Drittanbieter-Hinweise](THIRD-PARTY-NOTICES.md)**.
+
+## Datenschutz
+
+Imperio hat keinen eigenen Server, sammelt keine Daten und hat kein Tracking. Alles Weitere: **[Datenschutzerklärung](PRIVACY.md)**.
+
+## Hinweis
+
+**Kein offizielles Minecraft-Produkt. Nicht von Mojang oder Microsoft genehmigt oder mit ihnen verbunden.** Minecraft ist eine Marke von Mojang bzw. Microsoft.
 
 <div align="center">
 
