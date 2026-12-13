@@ -1,6 +1,13 @@
 Imperio – Lizenz- und Nutzungsbedingungen
 Copyright © 2026 Fabian Korte. Alle Rechte vorbehalten.
 
+KEIN OFFIZIELLES MINECRAFT-PRODUKT. NICHT VON MOJANG ODER MICROSOFT GENEHMIGT
+ODER MIT MOJANG ODER MICROSOFT VERBUNDEN.
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG
+OR MICROSOFT.
+Minecraft ist eine Marke von Mojang bzw. Microsoft. Zum Spielen brauchst du ein
+eigenes, gekauftes Minecraft: Java Edition.
+
 Diese Software („Imperio“) samt ihres Quellcodes, ihres übersetzten und
 verschleierten Programmcodes, ihrer Mod-Dateien, Texte, Grafiken, des Namens
 „Imperio“, des FK-Zeichens, des Schriftzugs „Fabian Korte“ und aller Designs
@@ -69,13 +76,20 @@ Anfragen werden nicht beantwortet und gelten als abgelehnt.
    solche unter „Alle Rechte vorbehalten“) bleiben Eigentum ihrer jeweiligen
    Urheber.
 
+   Imperio enthält außerdem Open-Source-Bausteine Dritter (unter anderem
+   Electron, Chromium, Node.js und adm-zip). Für diese Bausteine gelten
+   ausschließlich ihre eigenen Lizenzen, nicht diese Bedingungen. Du findest sie
+   in Imperio unter Einstellungen → Über Imperio → Drittanbieter-Lizenzen sowie
+   in LICENSE.electron.txt und LICENSES.chromium.html im Programmordner.
+
 
 5. Keine Gewährleistung
 
-   Die Software wird „wie besehen“ bereitgestellt, ohne jede ausdrückliche oder
-   stillschweigende Gewährleistung. Der Urheber haftet nicht für Schäden, die aus
-   der Nutzung oder Nichtnutzbarkeit der Software entstehen, soweit gesetzlich
-   zulässig.
+   Die Software wird kostenlos und „wie besehen“ bereitgestellt, ohne jede
+   ausdrückliche oder stillschweigende Gewährleistung. Der Urheber haftet nur für
+   Vorsatz und grobe Fahrlässigkeit. Unberührt bleibt die Haftung für Schäden aus
+   der Verletzung von Leben, Körper oder Gesundheit sowie nach dem
+   Produkthaftungsgesetz.
 
 
 6. Beendigung
