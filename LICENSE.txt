@@ -46,7 +46,10 @@ Anfragen werden nicht beantwortet und gelten als abgelehnt.
       Funktionen in anderer Software nachzubilden;
    e) die Software zu verkaufen, zu vermieten, unterzulizenzieren oder
       kommerziell zu verwerten;
-   f) Urheber-, Marken- oder Eigentumshinweise zu entfernen oder zu verändern.
+   f) Urheber-, Marken- oder Eigentumshinweise zu entfernen oder zu verändern;
+   g) die Software zum Cheaten zu verwenden, mit Cheat-Software zu kombinieren
+      oder ihre Schutzfunktionen zum Verbergen von Cheats einzusetzen. Näheres
+      regelt der Endnutzer-Lizenzvertrag (EULA.md), der Teil dieser Lizenz ist.
 
 
 3. Künstliche Intelligenz und automatisierte Systeme
