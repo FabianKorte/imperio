@@ -4,7 +4,7 @@
 
 # Imperio
 
-**The Minecraft launcher that fits your mods to every version automatically – with its own in-game client, 50+ themes and privacy first.**
+**The Minecraft launcher that fits your mods to every version automatically – with its own in-game client, 30 themes, sharing with friends and privacy first.**
 
 [Deutsch](README.md) · **English**
 
@@ -29,14 +29,16 @@ Imperio is a modern Minecraft launcher for Windows with its own in-game client. 
 ## Features
 
 - **Automatic mod matching** – On a version change, every mod is updated to the matching build, dependencies included. No more hunting and swapping files by hand.
+- **Share profiles, themes and settings** – Send a whole profile with all mods, resource packs and shaders to friends as a single `.imperio` file. Double-click it and Imperio sets everything up – mods come fresh and verified from Modrinth. In game, your theme and settings can be saved, loaded and sent the same way, the theme even as a short code for chat or Discord.
 - **Mods, resource packs & shaders via Modrinth** – Search and install right inside the launcher. Resource packs are enabled automatically when the game starts.
-- **In-game Imperio client** – A clear menu with tabs (right Shift): displays for FPS, coordinates, keystrokes, ping, armour and more, zoom, full brightness, chat tabs and chat designs. Every setting is explained and finely adjustable.
+- **In-game Imperio client** – A clear menu with tabs (right Shift): displays for FPS, coordinates, keystrokes, ping, armour and more, zoom, full brightness, chat tabs with up to 20 filter rules and chat designs. Every setting is explained and finely adjustable.
 - **Custom textures in game** – Change hearts, hunger, totem, crosshair and any item right inside the game: paint, ready-made templates (e.g. hardcore hearts or apples instead of drumsticks) and filters for hue, saturation and brightness. Applies instantly, no resource pack and no reload.
 - **Hunger info** – Saturation, preview when eating, exhaustion and food values in the tooltip, each one switchable. With AppleSkin installed, Imperio shows nothing twice, and custom hunger images still work.
 - **"Now playing"** – The music from your PC (Spotify, browser …) in game, with cover, progress and buttons for pause and skip, in several designs.
 - **Discord status** – Shows friends that you're playing Imperio. You choose what they see, with streamer mode.
 - **Glint and resource packs** – Custom patterns for the enchantment glint (e.g. End portal and Nether portal) and resource packs that load in the background – no loading screen.
-- **50+ themes, freely recolourable** – Recolour any theme with a slider, plus gradients and several button styles. Everything is customizable.
+- **30 themes, freely recolourable** – Recolour any theme with a slider, plus gradients and several button styles. Everything is customizable.
+- **New look** – Home page with an animated background video behind your rotatable 3D skin figure, a chrome Imperio logo in the main menu and high-resolution backgrounds.
 - **Performance & Java** – Graphics presets for more FPS, Java options applied automatically – each one explained – and vetted mods like Sodium for smoother play.
 - **Troubleshooting** – Explains crashes in plain language, names the mod involved and shows the log with a filter.
 - **Privacy** – Servers can't read your mods or key binds and can't reach your home network. Adjustable per mod, no telemetry.
@@ -53,12 +55,20 @@ Imperio is a modern Minecraft launcher for Windows with its own in-game client. 
 
 <table>
 <tr>
-<td><img src="assets/designs.jpg" alt="50+ themes, freely recolourable"></td>
-<td><img src="assets/ingame.jpg" alt="The Imperio client in-game"></td>
+<td><img src="assets/designs.jpg" alt="30 themes, freely recolourable"></td>
+<td><img src="assets/ingame.jpg" alt="Main menu with the Imperio client"></td>
 </tr>
 <tr>
-<td align="center"><b>50+ themes – recolour freely</b></td>
-<td align="center"><b>The Imperio client in-game</b></td>
+<td align="center"><b>30 themes – recolour freely</b></td>
+<td align="center"><b>Main menu in the Imperio look</b></td>
+</tr>
+<tr>
+<td><img src="assets/teilen-launcher.jpg" alt="Sharing a profile in the launcher"></td>
+<td><img src="assets/teilen-spiel.jpg" alt="Sharing theme and settings in game"></td>
+</tr>
+<tr>
+<td align="center"><b>Share whole profiles as a file</b></td>
+<td align="center"><b>Save and send your theme and settings</b></td>
 </tr>
 </table>
 
