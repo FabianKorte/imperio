@@ -4,7 +4,7 @@
 
 # Imperio
 
-**Der Minecraft-Launcher, der deine Mods automatisch an jede Version anpasst – mit eigenem Client im Spiel, über 50 Designs und Datenschutz an erster Stelle.**
+**Der Minecraft-Launcher, der deine Mods automatisch an jede Version anpasst – mit eigenem Client im Spiel, 30 Designs, Teilen mit Freunden und Datenschutz an erster Stelle.**
 
 **Deutsch** · [English](README.en.md)
 
@@ -29,14 +29,16 @@ Imperio ist ein moderner Minecraft-Launcher für Windows mit eigenem Client im S
 ## Funktionen
 
 - **Automatische Mod-Anpassung** – Beim Versionswechsel wird jeder Mod auf die passende Fassung gebracht, Abhängigkeiten inklusive. Kein Suchen und Austauschen von Hand mehr.
+- **Profile, Designs und Einstellungen teilen** – Ein ganzes Profil mit allen Mods, Ressourcenpaketen und Shadern als eine `.imperio`-Datei an Freunde schicken. Doppelklick, und Imperio richtet alles ein – Mods kommen frisch und geprüft von Modrinth. Im Spiel lassen sich Design und Einstellungen genauso speichern, laden und verschicken, das Design sogar als kurzer Code für Chat oder Discord.
 - **Mods, Ressourcenpakete & Shader über Modrinth** – Direkt im Launcher suchen und installieren. Ressourcenpakete werden beim Spielstart automatisch eingeschaltet.
-- **Imperio-Client im Spiel** – Ein übersichtliches Menü mit Reitern (rechte Umschalttaste): Anzeigen für FPS, Koordinaten, Tastenanzeige, Ping, Rüstung und mehr, Zoom, volle Helligkeit, Chat-Tabs und Chat-Designs. Jede Einstellung ist erklärt und fein einstellbar.
+- **Imperio-Client im Spiel** – Ein übersichtliches Menü mit Reitern (rechte Umschalttaste): Anzeigen für FPS, Koordinaten, Tastenanzeige, Ping, Rüstung und mehr, Zoom, volle Helligkeit, Chat-Tabs mit bis zu 20 Filterregeln und Chat-Designs. Jede Einstellung ist erklärt und fein einstellbar.
 - **Eigene Texturen im Spiel** – Herzen, Hunger, Totem, Fadenkreuz und jeden Gegenstand direkt im Spiel ändern: malen, fertige Vorlagen (z. B. Hardcore-Herzen oder Äpfel statt Keulen) und Filter für Farbton, Sättigung und Helligkeit. Wirkt sofort, ohne Ressourcenpaket und ohne Neuladen.
 - **Hunger-Infos** – Sättigung, Vorschau beim Essen, Erschöpfung und Nährwerte im Tooltip, jedes einzeln schaltbar. Mit AppleSkin zeigt Imperio nichts doppelt, eigene Hungerbilder funktionieren trotzdem.
 - **„Läuft gerade“** – Die Musik von deinem PC (Spotify, Browser …) im Spiel, mit Cover, Fortschritt und Knöpfen für Pause und Weiter, in mehreren Designs.
 - **Discord-Status** – Zeigt Freunden, dass du Imperio spielst. Was sie sehen, stellst du selbst ein, mit Streamer-Modus.
 - **Schimmer und Ressourcenpakete** – Eigene Muster für den Verzauberungs-Glanz (z. B. Endportal und Netherportal) und Ressourcenpakete, die im Hintergrund laden – ohne Ladebildschirm.
-- **Über 50 Designs, frei einfärbbar** – Jedes Design lässt sich mit einem Regler beliebig umfärben, dazu Farbverläufe und verschiedene Knopfstile. Alles anpassbar.
+- **30 Designs, frei einfärbbar** – Jedes Design lässt sich mit einem Regler beliebig umfärben, dazu Farbverläufe und verschiedene Knopfstile. Alles anpassbar.
+- **Neuer Look** – Startseite mit animiertem Hintergrundvideo hinter deiner drehbaren 3D-Skin-Figur, Imperio-Schriftzug in Chrom im Hauptmenü und hochauflösende Hintergründe.
 - **Leistung & Java** – Grafikstufen für mehr FPS, Java-Optionen automatisch einsetzen lassen – jede mit Erklärung – und geprüfte Mods wie Sodium für flüssigeres Spielen.
 - **Fehlersuche** – Erklärt Abstürze in Klartext, nennt die beteiligte Mod und zeigt das Protokoll mit Filter.
 - **Datenschutz** – Server können deine Mods und Tastenbelegung nicht auslesen und nicht auf dein Heimnetz zugreifen. Pro Mod einstellbar, keine Telemetrie.
@@ -53,12 +55,20 @@ Imperio ist ein moderner Minecraft-Launcher für Windows mit eigenem Client im S
 
 <table>
 <tr>
-<td><img src="assets/designs.jpg" alt="Über 50 Designs, frei einfärbbar"></td>
-<td><img src="assets/ingame.jpg" alt="Imperio-Client im Spiel"></td>
+<td><img src="assets/designs.jpg" alt="30 Designs, frei einfärbbar"></td>
+<td><img src="assets/ingame.jpg" alt="Hauptmenü mit dem Imperio-Client"></td>
 </tr>
 <tr>
-<td align="center"><b>Über 50 Designs – beliebig einfärbbar</b></td>
-<td align="center"><b>Der Imperio-Client im Spiel</b></td>
+<td align="center"><b>30 Designs – beliebig einfärbbar</b></td>
+<td align="center"><b>Hauptmenü im Imperio-Look</b></td>
+</tr>
+<tr>
+<td><img src="assets/teilen-launcher.jpg" alt="Profil teilen im Launcher"></td>
+<td><img src="assets/teilen-spiel.jpg" alt="Design und Einstellungen teilen im Spiel"></td>
+</tr>
+<tr>
+<td align="center"><b>Ganze Profile als Datei teilen</b></td>
+<td align="center"><b>Design und Einstellungen speichern und verschicken</b></td>
 </tr>
 </table>
 
