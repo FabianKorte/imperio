@@ -42,7 +42,7 @@ Imperio ist ein moderner Minecraft-Launcher für Windows mit eigenem Client im S
 - **Leistung & Java** – Grafikstufen für mehr FPS, Java-Optionen automatisch einsetzen lassen – jede mit Erklärung – und geprüfte Mods wie Sodium für flüssigeres Spielen.
 - **Fehlersuche** – Erklärt Abstürze in Klartext, nennt die beteiligte Mod und zeigt das Protokoll mit Filter.
 - **Datenschutz** – Server können deine Mods und Tastenbelegung nicht auslesen und nicht auf dein Heimnetz zugreifen. Pro Mod einstellbar, keine Telemetrie.
-- **Direktstart** – Einmal anmelden, direkt spielen – ohne Umweg über den offiziellen Launcher.
+- **Direktstart mit mehreren Konten** – Einmal mit Microsoft anmelden, direkt spielen – ohne Umweg über den offiziellen Launcher. Mehrere Minecraft-Konten lassen sich anmelden und mit einem Klick wechseln.
 - **Automatische Updates** – Imperio prüft von selbst und bietet neue Versionen mit einem Klick an.
 
 ## Blick hinein
