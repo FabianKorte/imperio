@@ -2,9 +2,9 @@
 
 *English version below.*
 
-Stand: 13. Dezember 2026
+Stand: 19. Dezember 2026
 
-Imperio ist ein kostenloser Minecraft-Launcher mit eigenem Client. Es gibt **keinen Imperio-Server**: Imperio sammelt keine Daten, hat keine eigene Analyse, keine Werbung und kein Tracking. Alles, was Imperio speichert, bleibt auf deinem PC.
+Imperio ist ein kostenloser Minecraft-Launcher mit eigenem Client. Imperio sammelt keine Daten über dich, hat keine eigene Analyse, keine Werbung und kein Tracking. Was Imperio speichert, bleibt auf deinem PC. Einen eigenen Server gibt es nur für eine Sache: Meldungen über Cheater und die Sperrliste (siehe unten).
 
 ## Was auf deinem PC gespeichert wird
 
@@ -12,9 +12,7 @@ Im Ordner `%APPDATA%\Imperio`:
 
 - deine Profile, Mods, Einstellungen, Server-Liste und Spielstände,
 - Protokolldateien (Logs), damit Fehler gefunden werden können,
-- wenn du dich direkt in Imperio anmeldest: ein Anmelde-Schlüssel von Microsoft (Refresh-Token), **verschlüsselt mit Windows**. Dein Passwort sieht Imperio nie – du gibst es nur auf der Microsoft-Seite ein.
-
-Meldest du dich über Prism Launcher an, speichert Prism deine Anmeldung in seinem eigenen Ordner.
+- wenn du dich direkt in Imperio anmeldest: je angemeldetem Konto ein Anmelde-Schlüssel von Microsoft (Refresh-Token), **verschlüsselt mit Windows**. Dein Passwort sieht Imperio nie – du gibst es nur auf der Microsoft-Seite ein.
 
 ## Mit wem Imperio Verbindung aufnimmt
 
@@ -27,17 +25,26 @@ Imperio verbindet sich nur mit den Diensten, die zum Spielen nötig sind. Dabei 
 | Modrinth (modrinth.com) | Mods suchen und herunterladen, Bilder anzeigen |
 | Fabric, Quilt, NeoForge | Mod-Loader herunterladen |
 | GitHub (github.com) | Nach Updates für Imperio suchen |
-| Prism Launcher (prismlauncher.org) | nur, wenn du Prism nutzt |
+| imperio.fabiankorte.net | Sperrliste laden. Es wird immer die ganze Liste geladen, dein Name oder Konto wird dabei **nicht** übertragen |
 | Minecraft-Server | nur die Server, die du selbst betrittst |
 | mc-heads.net | nur wenn du im Client „Discord › Dein Kopf“ einschaltest (Standard: aus): Discord lädt dort das Bild deines Minecraft-Kopfes; der Dienst erfährt dafür deinen Spielernamen |
 
 ## Im Spiel
 
 - Die Minecraft-Telemetrie (Nutzungsdaten an Mojang) blockiert der Imperio-Client standardmäßig. Du kannst das in den Client-Einstellungen ändern.
-- Imperio schickt aus dem Spiel nichts an eigene Server – es gibt keine.
+- Imperio schickt aus dem Spiel keine Daten über dich an eigene Server. Geladen wird nur die Sperrliste.
 - **Discord-Status** (abschaltbar): Läuft die Discord-App auf deinem PC, zeigt der Client dort, dass du Imperio spielst. Die Daten gehen nur an die Discord-App auf deinem PC und von dort an Discord. Was Freunde sehen (Welt, Spielerzahl, Server-Adresse, Kopf, eigener Knopf), stellst du einzeln ein. Der Streamer-Modus verbirgt Adresse und Kopf immer.
 - **„Läuft gerade“** (Standard: aus): Der Client liest Titel, Künstler, Fortschritt und Cover der Musik, die auf deinem PC spielt, aus der Medienanzeige von Windows (unter Linux über playerctl). Das bleibt auf deinem PC; nichts davon geht ins Internet.
 - **Eigene Texturen** speichert der Client nur auf deinem PC im Spielordner unter `imperio-textures`.
+
+## Meldungen und Sperren
+
+Server-Betreiber können Spieler melden, die Imperio zum Cheaten benutzen. Gespeichert werden dann: Minecraft-Name und Konto-Kennung (UUID) des gemeldeten Spielers, Server-Adresse, Beschreibung, ein Link zu Beweisen und ein Kontakt des Meldenden. Nur der Urheber kann das lesen und entscheidet von Hand. Zweck ist der Schutz vor Missbrauch (berechtigtes Interesse).
+
+- Die öffentliche Sperrliste enthält eine Prüfsumme der Konto-Kennung, den Grund und das Ende der Sperre, keinen Namen.
+- Abgelehnte Meldungen werden nach 90 Tagen gelöscht, bestätigte 90 Tage nach Ende der Sperre. Ein Verlauf der Entscheidungen bleibt ein Jahr.
+- IP-Adressen liegen nur kurz im Arbeitsspeicher, um Spam zu begrenzen. Der Server steht hinter Cloudflare.
+- Auskunft, Widerspruch oder Löschung: über die Projektseite.
 
 ## Löschen
 
@@ -55,9 +62,9 @@ Imperio ist kein offizielles Minecraft-Produkt und nicht von Mojang oder Microso
 
 # Privacy – Imperio
 
-Last updated: December 13, 2026
+Last updated: December 19, 2026
 
-Imperio is a free Minecraft launcher with its own client. There is **no Imperio server**: Imperio does not collect any data and has no analytics, no ads and no tracking. Everything Imperio stores stays on your PC.
+Imperio is a free Minecraft launcher with its own client. Imperio does not collect data about you and has no analytics, no ads and no tracking. What Imperio stores stays on your PC. It has a server of its own for one thing only: reports about cheaters and the block list (see below).
 
 ## Stored on your PC
 
@@ -65,9 +72,7 @@ In the folder `%APPDATA%\Imperio`:
 
 - your profiles, mods, settings, server list and worlds,
 - log files, so problems can be found,
-- if you sign in directly in Imperio: a Microsoft sign-in key (refresh token), **encrypted by Windows**. Imperio never sees your password – you only enter it on Microsoft's page.
-
-If you sign in through Prism Launcher, Prism stores your sign-in in its own folder.
+- if you sign in directly in Imperio: one Microsoft sign-in key (refresh token) per signed-in account, **encrypted by Windows**. Imperio never sees your password – you only enter it on Microsoft's page.
 
 ## Services Imperio connects to
 
@@ -80,17 +85,26 @@ Imperio only connects to the services needed to play. Each service technically s
 | Modrinth (modrinth.com) | Searching and downloading mods, showing images |
 | Fabric, Quilt, NeoForge | Downloading mod loaders |
 | GitHub (github.com) | Checking for Imperio updates |
-| Prism Launcher (prismlauncher.org) | only if you use Prism |
+| imperio.fabiankorte.net | Loading the block list. The whole list is always loaded, your name or account is **not** sent |
 | Minecraft servers | only the servers you join yourself |
 | mc-heads.net | only if you turn on "Discord › Your head" in the client (default: off): Discord loads the picture of your Minecraft head from there; the service learns your player name for that |
 
 ## In game
 
 - The Imperio client blocks Minecraft telemetry (usage data sent to Mojang) by default. You can change this in the client settings.
-- Imperio sends nothing from the game to servers of its own – there are none.
+- Imperio sends no data about you from the game to servers of its own. It only loads the block list.
 - **Discord status** (can be turned off): If the Discord app runs on your PC, the client shows there that you play Imperio. The data only goes to the Discord app on your PC and from there to Discord. You choose what friends see (world, player count, server address, head, custom button). Streamer mode always hides address and head.
 - **"Now playing"** (default: off): The client reads title, artist, progress and cover of the music playing on your PC from the Windows media controls (on Linux via playerctl). It stays on your PC; nothing of it goes to the internet.
 - **Custom textures** are only stored on your PC in the game folder under `imperio-textures`.
+
+## Reports and blocks
+
+Server owners can report players who use Imperio to cheat. The following is then stored: Minecraft name and account ID (UUID) of the reported player, server address, description, a link to evidence and a contact of the reporter. Only the author can read this and decides by hand. The purpose is protection against abuse (legitimate interest).
+
+- The public block list contains a checksum of the account ID, the reason and the end of the block, no name.
+- Rejected reports are deleted after 90 days, confirmed ones 90 days after the block ends. A history of decisions is kept for one year.
+- IP addresses are only kept briefly in memory to limit spam. The server is behind Cloudflare.
+- Access, objection or deletion: via the project page.
 
 ## Deleting
 
