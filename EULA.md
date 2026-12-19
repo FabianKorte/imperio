@@ -2,7 +2,7 @@
 
 **Imperio – Launcher und Imperio-Client**
 Copyright © 2026 Fabian Korte. Alle Rechte vorbehalten.
-Fassung 1 vom 13. Dezember 2026
+Fassung 2 vom 19. Dezember 2026
 
 Dieser Vertrag gilt für jede Nutzung von Imperio: den Launcher, den Imperio-Client im Spiel und alle Updates. Er ergänzt die Lizenz (`LICENSE.txt`). Beide gelten zusammen. Bei Widersprüchen gilt die strengere Regel.
 
@@ -41,9 +41,11 @@ Imperio darf nicht verwendet werden, um andere Spieler, Server oder Dienste zu b
 
 1. Bei jedem Verstoß gegen diesen Vertrag erlischt dein Recht zur Nutzung von Imperio **sofort und automatisch**, ohne Mahnung oder Mitteilung. Du musst Imperio dann löschen.
 2. Der Urheber kann dir die Nutzung von Imperio, von Updates und jede Unterstützung dauerhaft verweigern.
-3. Server-Betreiber dürfen Verstöße nach ihren eigenen Regeln ahnden (z. B. durch Kick oder Bann). Imperio schützt dich davor nicht und hilft nicht beim Umgehen solcher Maßnahmen.
-4. Für Strafen, Sperren, verlorene Konten, Gegenstände oder Spielstände, die aus einem Verstoß entstehen, übernimmt der Urheber keinerlei Haftung.
-5. Weitergehende Ansprüche des Urhebers, insbesondere auf Unterlassung und Schadensersatz, bleiben vorbehalten.
+3. Server-Betreiber können Verstöße melden. Der Urheber prüft jede Meldung selbst und kann danach dein Minecraft-Konto auf Zeit oder dauerhaft für Imperio sperren. Der Grund wird dir beim Start angezeigt. Die Sperre gilt nur für Imperio, nicht für Minecraft. Hältst du sie für falsch, kannst du über die Projektseite auf GitHub widersprechen.
+4. Das Umgehen einer Sperre ist verboten.
+5. Server-Betreiber dürfen Verstöße nach ihren eigenen Regeln ahnden (z. B. durch Kick oder Bann). Imperio schützt dich davor nicht und hilft nicht beim Umgehen solcher Maßnahmen.
+6. Für Strafen, Sperren, verlorene Konten, Gegenstände oder Spielstände, die aus einem Verstoß entstehen, übernimmt der Urheber keinerlei Haftung.
+7. Weitergehende Ansprüche des Urhebers, insbesondere auf Unterlassung und Schadensersatz, bleiben vorbehalten.
 
 ## 6. Keine Gewähr für Erlaubnis auf Servern
 
