@@ -35,13 +35,14 @@ Imperio ist ein moderner Minecraft-Launcher für Windows mit eigenem Client im S
 - **Eigene Texturen im Spiel** – Herzen, Hunger, Totem, Fadenkreuz und jeden Gegenstand direkt im Spiel ändern: malen, fertige Vorlagen (z. B. Hardcore-Herzen oder Äpfel statt Keulen) und Filter für Farbton, Sättigung und Helligkeit. Wirkt sofort, ohne Ressourcenpaket und ohne Neuladen.
 - **Skin-Editor** – Den eigenen Skin im Launcher direkt auf der 3D-Figur bemalen, mit Überzug, Spiegeln und Füllen. Als PNG speichern oder ins Minecraft-Konto hochladen.
 - **Geräusche anpassen** – Glas, Eis und alle anderen Blöcke leiser machen, stummschalten oder durch eigene Geräusche ersetzen, ohne Neustart.
-- **Plugins** – Eigene Erweiterungen im laufenden Spiel laden, neu laden und abschalten.
+- **Plugins** – Erweiterungen direkt im Spiel entdecken, installieren und abschalten, ohne Neustart. Auch eigene.
 - **Hunger-Infos** – Sättigung, Vorschau beim Essen, Erschöpfung und Nährwerte im Tooltip, jedes einzeln schaltbar. Mit AppleSkin zeigt Imperio nichts doppelt, eigene Hungerbilder funktionieren trotzdem.
 - **„Läuft gerade“** – Die Musik von deinem PC (Spotify, Browser …) im Spiel, mit Cover, Fortschritt und Knöpfen für Pause und Weiter, in mehreren Designs.
 - **Discord-Status** – Zeigt Freunden, dass du Imperio spielst. Was sie sehen, stellst du selbst ein, mit Streamer-Modus.
 - **Schimmer und Ressourcenpakete** – Eigene Muster für den Verzauberungs-Glanz (z. B. Endportal und Netherportal) und Ressourcenpakete, die im Hintergrund laden – ohne Ladebildschirm.
 - **30 Designs, frei einfärbbar** – Jedes Design lässt sich mit einem Regler beliebig umfärben, dazu Farbverläufe und verschiedene Knopfstile. Alles anpassbar.
-- **Neuer Look** – Startseite mit animiertem Hintergrundvideo hinter deiner drehbaren 3D-Skin-Figur, Imperio-Schriftzug in Chrom im Hauptmenü und hochauflösende Hintergründe.
+- **Ruhiger, klarer Look** – Startseite mit Landschaft und deiner drehbaren 3D-Skin-Figur vor der Sonne, ohne Blitzen und Flackern. Im Spiel der Imperio-Schriftzug in Chrom.
+- **Schneller Start** – Imperio bereitet Minecraft im Hintergrund vor. Mit 28 Mods gemessen: 9,4 statt 16,2 Sekunden bis zum Hauptmenü.
 - **Leistung & Java** – Grafikstufen für mehr FPS, Java-Optionen automatisch einsetzen lassen – jede mit Erklärung – und geprüfte Mods wie Sodium für flüssigeres Spielen.
 - **Fehlersuche** – Erklärt Abstürze in Klartext, nennt die beteiligte Mod und zeigt das Protokoll mit Filter.
 - **Datenschutz** – Server können deine Mods und Tastenbelegung nicht auslesen und nicht auf dein Heimnetz zugreifen. Pro Mod einstellbar, keine Telemetrie.
@@ -85,7 +86,7 @@ Imperio ist ein moderner Minecraft-Launcher für Windows mit eigenem Client im S
 4. Fertig – ab jetzt aktualisiert sich Imperio von selbst.
 
 > **Windows zeigt „Der Computer wurde durch Windows geschützt“ oder „Unbekannter Herausgeber“?**
-> Das kommt, weil Imperio nicht mit einem kostenpflichtigen Firmen-Zertifikat signiert ist. Klicke auf **„Weitere Informationen“** und dann auf **„Trotzdem ausführen“**. Lade Imperio nur von dieser Seite herunter.
+> Das kommt, weil Imperio nicht mit einem kostenpflichtigen Firmen-Zertifikat signiert ist. Klicke auf **„Weitere Informationen“** und dann auf **„Trotzdem ausführen“**. Lade Imperio nur von dieser Seite oder von [imperio.fabiankorte.net](https://imperio.fabiankorte.net) herunter.
 
 ## Updates
 
