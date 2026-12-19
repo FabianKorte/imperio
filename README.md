@@ -33,6 +33,9 @@ Imperio ist ein moderner Minecraft-Launcher für Windows mit eigenem Client im S
 - **Mods, Ressourcenpakete & Shader über Modrinth** – Direkt im Launcher suchen und installieren. Ressourcenpakete werden beim Spielstart automatisch eingeschaltet.
 - **Imperio-Client im Spiel** – Ein übersichtliches Menü mit Reitern (rechte Umschalttaste): Anzeigen für FPS, Koordinaten, Tastenanzeige, Ping, Rüstung und mehr, Zoom, volle Helligkeit, Chat-Tabs mit bis zu 20 Filterregeln und Chat-Designs. Jede Einstellung ist erklärt und fein einstellbar.
 - **Eigene Texturen im Spiel** – Herzen, Hunger, Totem, Fadenkreuz und jeden Gegenstand direkt im Spiel ändern: malen, fertige Vorlagen (z. B. Hardcore-Herzen oder Äpfel statt Keulen) und Filter für Farbton, Sättigung und Helligkeit. Wirkt sofort, ohne Ressourcenpaket und ohne Neuladen.
+- **Skin-Editor** – Den eigenen Skin im Launcher direkt auf der 3D-Figur bemalen, mit Überzug, Spiegeln und Füllen. Als PNG speichern oder ins Minecraft-Konto hochladen.
+- **Geräusche anpassen** – Glas, Eis und alle anderen Blöcke leiser machen, stummschalten oder durch eigene Geräusche ersetzen, ohne Neustart.
+- **Plugins** – Eigene Erweiterungen im laufenden Spiel laden, neu laden und abschalten.
 - **Hunger-Infos** – Sättigung, Vorschau beim Essen, Erschöpfung und Nährwerte im Tooltip, jedes einzeln schaltbar. Mit AppleSkin zeigt Imperio nichts doppelt, eigene Hungerbilder funktionieren trotzdem.
 - **„Läuft gerade“** – Die Musik von deinem PC (Spotify, Browser …) im Spiel, mit Cover, Fortschritt und Knöpfen für Pause und Weiter, in mehreren Designs.
 - **Discord-Status** – Zeigt Freunden, dass du Imperio spielst. Was sie sehen, stellst du selbst ein, mit Streamer-Modus.
@@ -106,7 +109,7 @@ Open-Source-Bausteine anderer Projekte stehen unter ihren eigenen Lizenzen: **[D
 
 ## Datenschutz
 
-Imperio hat keinen eigenen Server, sammelt keine Daten und hat kein Tracking. Alles Weitere: **[Datenschutzerklärung](PRIVACY.md)**.
+Imperio sammelt keine Daten über dich und hat kein Tracking. Ein eigener Server nimmt nur Meldungen über Cheater an und liefert die Sperrliste. Alles Weitere: **[Datenschutzerklärung](PRIVACY.md)**.
 
 ## Hinweis
 
