@@ -33,6 +33,9 @@ Imperio is a modern Minecraft launcher for Windows with its own in-game client. 
 - **Mods, resource packs & shaders via Modrinth** – Search and install right inside the launcher. Resource packs are enabled automatically when the game starts.
 - **In-game Imperio client** – A clear menu with tabs (right Shift): displays for FPS, coordinates, keystrokes, ping, armour and more, zoom, full brightness, chat tabs with up to 20 filter rules and chat designs. Every setting is explained and finely adjustable.
 - **Custom textures in game** – Change hearts, hunger, totem, crosshair and any item right inside the game: paint, ready-made templates (e.g. hardcore hearts or apples instead of drumsticks) and filters for hue, saturation and brightness. Applies instantly, no resource pack and no reload.
+- **Skin editor** – Paint your own skin right on the 3D figure in the launcher, with overlay, mirroring and fill. Save it as a PNG or upload it to your Minecraft account.
+- **Custom sounds** – Make glass, ice and every other block quieter, mute them or replace them with your own sounds, without a restart.
+- **Plugins** – Load, reload and turn off your own extensions while the game is running.
 - **Hunger info** – Saturation, preview when eating, exhaustion and food values in the tooltip, each one switchable. With AppleSkin installed, Imperio shows nothing twice, and custom hunger images still work.
 - **"Now playing"** – The music from your PC (Spotify, browser …) in game, with cover, progress and buttons for pause and skip, in several designs.
 - **Discord status** – Shows friends that you're playing Imperio. You choose what they see, with streamer mode.
@@ -106,7 +109,7 @@ Open-source components from other projects are under their own licenses: **[Thir
 
 ## Privacy
 
-Imperio has no server of its own, collects no data and has no tracking. Details: **[Privacy policy](PRIVACY.md)**.
+Imperio collects no data about you and has no tracking. A server of its own only receives reports about cheaters and provides the block list. Details: **[Privacy policy](PRIVACY.md)**.
 
 ## Notice
 
