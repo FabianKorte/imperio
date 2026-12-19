@@ -35,13 +35,14 @@ Imperio is a modern Minecraft launcher for Windows with its own in-game client. 
 - **Custom textures in game** – Change hearts, hunger, totem, crosshair and any item right inside the game: paint, ready-made templates (e.g. hardcore hearts or apples instead of drumsticks) and filters for hue, saturation and brightness. Applies instantly, no resource pack and no reload.
 - **Skin editor** – Paint your own skin right on the 3D figure in the launcher, with overlay, mirroring and fill. Save it as a PNG or upload it to your Minecraft account.
 - **Custom sounds** – Make glass, ice and every other block quieter, mute them or replace them with your own sounds, without a restart.
-- **Plugins** – Load, reload and turn off your own extensions while the game is running.
+- **Plugins** – Discover, install and turn off extensions right in the game, no restart needed. Your own work too.
 - **Hunger info** – Saturation, preview when eating, exhaustion and food values in the tooltip, each one switchable. With AppleSkin installed, Imperio shows nothing twice, and custom hunger images still work.
 - **"Now playing"** – The music from your PC (Spotify, browser …) in game, with cover, progress and buttons for pause and skip, in several designs.
 - **Discord status** – Shows friends that you're playing Imperio. You choose what they see, with streamer mode.
 - **Glint and resource packs** – Custom patterns for the enchantment glint (e.g. End portal and Nether portal) and resource packs that load in the background – no loading screen.
 - **30 themes, freely recolourable** – Recolour any theme with a slider, plus gradients and several button styles. Everything is customizable.
-- **New look** – Home page with an animated background video behind your rotatable 3D skin figure, a chrome Imperio logo in the main menu and high-resolution backgrounds.
+- **Calm, clear look** – A landscape with your rotatable 3D skin figure in front of the sun, no flashing or flickering. In game, the Imperio lettering in chrome.
+- **Fast start** – Imperio prepares Minecraft in the background. Measured with 28 mods: 9.4 instead of 16.2 seconds to the main menu.
 - **Performance & Java** – Graphics presets for more FPS, Java options applied automatically – each one explained – and vetted mods like Sodium for smoother play.
 - **Troubleshooting** – Explains crashes in plain language, names the mod involved and shows the log with a filter.
 - **Privacy** – Servers can't read your mods or key binds and can't reach your home network. Adjustable per mod, no telemetry.
@@ -85,7 +86,7 @@ Imperio is a modern Minecraft launcher for Windows with its own in-game client. 
 4. Done – from now on Imperio updates itself.
 
 > **Windows says "Windows protected your PC" or "Unknown publisher"?**
-> This happens because Imperio isn't signed with a paid company certificate. Click **"More info"**, then **"Run anyway"**. Only download Imperio from this page.
+> This happens because Imperio isn't signed with a paid company certificate. Click **"More info"**, then **"Run anyway"**. Only download Imperio from this page or from [imperio.fabiankorte.net](https://imperio.fabiankorte.net/en).
 
 ## Updates
 
