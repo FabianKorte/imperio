@@ -16,7 +16,7 @@
 
 <br>
 
-[![Download Imperio](https://img.shields.io/badge/Download%20Imperio-e0182d?style=for-the-badge)](https://github.com/FabianKorte/imperio/releases/latest)
+[![Download Imperio](https://img.shields.io/badge/Download%20Imperio-e0182d?style=for-the-badge)](https://imperio.fabiankorte.net/en)
 
 </div>
 
@@ -80,7 +80,7 @@ Imperio is a modern Minecraft launcher for Windows with its own in-game client. 
 
 ## Installation
 
-1. Download the latest version: **[Imperio Setup](https://github.com/FabianKorte/imperio/releases/latest)**.
+1. Download the latest version: **[Imperio Setup](https://imperio.fabiankorte.net/en)**.
 2. Run the installer. Choose **"For all users"** when asked.
 3. Close Minecraft and any running launcher first.
 4. Done – from now on Imperio updates itself.
