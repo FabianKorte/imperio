@@ -1,0 +1,52 @@
+{
+  "plugins": [
+    {
+      "id": "kuerzel",
+      "name": "Chat-Kürzel",
+      "version": "1.0",
+      "author": "Imperio",
+      "description": "Kurz tippen, lang senden. Nach „.kuerzel gg Gutes Spiel!“ wird aus „:gg“ der ganze Text",
+      "description_en": "Type short, send long. After \".kuerzel gg Good game!\", \":gg\" becomes the full text",
+      "api": 1,
+      "minecraft": [
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "file": "kuerzel-1.0.jar",
+      "sha256": "608d4b66ebfc6682cfb21d00b264b8a05db9705eaf8773573ac7d8d402c6003a"
+    },
+    {
+      "id": "timer",
+      "name": "Timer",
+      "version": "1.0",
+      "author": "Imperio",
+      "description": "Zählt herunter und klingelt. Start mit „.timer 5m Ofen“, „.timer stop“ beendet alle",
+      "description_en": "Counts down and rings. Start with \".timer 5m Furnace\", \".timer stop\" ends all",
+      "api": 1,
+      "minecraft": [
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "file": "timer-1.0.jar",
+      "sha256": "14b640ffa6a5b84c483a95b829ce6f83b755dcab6faa8ff3d652510c54b9b804"
+    },
+    {
+      "id": "uhr",
+      "name": "Uhr",
+      "version": "1.1",
+      "author": "Imperio",
+      "description": "Mit Sekunden, frei platzierbar. „.uhr“ blendet sie aus, „.uhr 50 2“ verschiebt sie",
+      "description_en": "With seconds, placed anywhere. \".uhr\" hides it, \".uhr 50 2\" moves it",
+      "api": 1,
+      "minecraft": [
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "file": "uhr-1.1.jar",
+      "sha256": "c0feca7c59cb63bbee869d8457217293f663a249079c58fb74823f652714dad8"
+    }
+  ]
+}
