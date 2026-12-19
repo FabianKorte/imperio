@@ -24,8 +24,8 @@ Imperio verbindet sich nur mit den Diensten, die zum Spielen nötig sind. Dabei 
 | Mojang / Minecraft (minecraftservices.com, mojang.com, minecraft.net) | Spielbesitz prüfen, Profil und Skin, Spieldateien laden |
 | Modrinth (modrinth.com) | Mods suchen und herunterladen, Bilder anzeigen |
 | Fabric, Quilt, NeoForge | Mod-Loader herunterladen |
-| GitHub (github.com) | Nach Updates für Imperio suchen |
-| imperio.fabiankorte.net | Sperrliste laden. Es wird immer die ganze Liste geladen, dein Name oder Konto wird dabei **nicht** übertragen |
+| GitHub (github.com, raw.githubusercontent.com) | Nach Updates für Imperio suchen; im Spiel die Plugin-Liste und Plugins laden, wenn du die Seite „Plugins“ öffnest |
+| imperio.fabiankorte.net | Offizielle Seite mit Download (leitet zu GitHub weiter) und Sperrliste laden. Es wird immer die ganze Liste geladen, dein Name oder Konto wird dabei **nicht** übertragen |
 | Minecraft-Server | nur die Server, die du selbst betrittst |
 | mc-heads.net | nur wenn du im Client „Discord › Dein Kopf“ einschaltest (Standard: aus): Discord lädt dort das Bild deines Minecraft-Kopfes; der Dienst erfährt dafür deinen Spielernamen |
 
@@ -84,8 +84,8 @@ Imperio only connects to the services needed to play. Each service technically s
 | Mojang / Minecraft (minecraftservices.com, mojang.com, minecraft.net) | Checking game ownership, profile and skin, downloading game files |
 | Modrinth (modrinth.com) | Searching and downloading mods, showing images |
 | Fabric, Quilt, NeoForge | Downloading mod loaders |
-| GitHub (github.com) | Checking for Imperio updates |
-| imperio.fabiankorte.net | Loading the block list. The whole list is always loaded, your name or account is **not** sent |
+| GitHub (github.com, raw.githubusercontent.com) | Checking for Imperio updates; in game loading the plugin list and plugins when you open the "Plugins" page |
+| imperio.fabiankorte.net | Official site with the download (redirects to GitHub) and loading the block list. The whole list is always loaded, your name or account is **not** sent |
 | Minecraft servers | only the servers you join yourself |
 | mc-heads.net | only if you turn on "Discord › Your head" in the client (default: off): Discord loads the picture of your Minecraft head from there; the service learns your player name for that |
 
