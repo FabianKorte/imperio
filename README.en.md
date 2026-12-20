@@ -35,7 +35,7 @@ Imperio is a modern Minecraft launcher for Windows with its own in-game client. 
 - **Custom textures in game** – Change hearts, hunger, totem, crosshair and any item right inside the game: paint, ready-made templates (e.g. hardcore hearts or apples instead of drumsticks) and filters for hue, saturation and brightness. Applies instantly, no resource pack and no reload.
 - **Skin editor** – Paint your own skin right on the 3D figure in the launcher, with overlay, mirroring and fill. Save it as a PNG or upload it to your Minecraft account.
 - **Custom sounds** – Make glass, ice and every other block quieter, mute them or replace them with your own sounds, without a restart.
-- **Plugins** – Discover, install and turn off extensions right in the game, no restart needed. Your own work too.
+- **Plugins** – Discover, install and turn off extensions right in the game, no restart needed. For example a calculator, notes with to-do lists and command hotkeys. Your own work too.
 - **Hunger info** – Saturation, preview when eating, exhaustion and food values in the tooltip, each one switchable. With AppleSkin installed, Imperio shows nothing twice, and custom hunger images still work.
 - **"Now playing"** – The music from your PC (Spotify, browser …) in game, with cover, progress and buttons for pause and skip, in several designs.
 - **Discord status** – Shows friends that you're playing Imperio. You choose what they see, with streamer mode.
