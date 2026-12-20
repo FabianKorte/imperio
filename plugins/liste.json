@@ -17,6 +17,54 @@
       "sha256": "608d4b66ebfc6682cfb21d00b264b8a05db9705eaf8773573ac7d8d402c6003a"
     },
     {
+      "id": "notizen",
+      "name": "Notizen & To-do",
+      "version": "1.0",
+      "author": "Imperio",
+      "description": "Notizblock und Aufgabenliste mit .notizen. Offene Aufgaben auf Wunsch im Bild",
+      "description_en": "Notepad and to-do list with .notes. Open tasks on screen if you like",
+      "api": 2,
+      "minecraft": [
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "file": "notizen-1.0.jar",
+      "sha256": "fa871d37215d95b1e28ccfdd2597e0156aae8076907f6ed2fc69191034dba7a3"
+    },
+    {
+      "id": "rechner",
+      "name": "Taschenrechner",
+      "version": "1.0",
+      "author": "Imperio",
+      "description": "Rechnet im Chat mit =64*27 oder im Fenster mit .rechner. Zeigt auch Stacks und Kisten",
+      "description_en": "Calculates in chat with =64*27 or in a window with .calc. Also shows stacks and chests",
+      "api": 2,
+      "minecraft": [
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "file": "rechner-1.0.jar",
+      "sha256": "82556dfb82cc38fbb14a4e868785b7fccfdf05c8f5023bc5b278bb526471484b"
+    },
+    {
+      "id": "tasten",
+      "name": "Befehls-Tasten",
+      "version": "1.0",
+      "author": "Imperio",
+      "description": "Befehle auf Tasten legen, etwa /home auf H. Einrichten mit .tasten",
+      "description_en": "Put commands on keys, like /home on H. Set up with .keys",
+      "api": 2,
+      "minecraft": [
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "file": "tasten-1.0.jar",
+      "sha256": "5de3b67f8b05ff14910807c495f095471093adf9cb24a4f3cb68530074621936"
+    },
+    {
       "id": "timer",
       "name": "Timer",
       "version": "1.0",
