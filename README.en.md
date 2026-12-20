@@ -42,7 +42,7 @@ Imperio is a modern Minecraft launcher for Windows with its own in-game client. 
 - **"Now playing"** – The music from your PC (Spotify, browser …) in game, with cover, progress and buttons for pause and skip, in several designs.
 - **Discord status** – Shows friends that you're playing Imperio. You choose what they see, with streamer mode.
 - **Glint and resource packs** – Custom patterns for the enchantment glint (e.g. End portal and Nether portal) and resource packs that load in the background – no loading screen.
-- **Effects** – Glowing hits, shockwaves on a victory, trails, wings, a halo and more in eight colour sets. Only you see them, nothing flashes, and they scale down on their own when FPS drop.
+- **Effects in menus and launcher** – Floating embers, sparks on click, light that follows the mouse and smooth transitions. Nothing flashes, everything can be turned off, and it costs no FPS while playing.
 - **30 themes, freely recolourable** – Recolour any theme with a slider, plus gradients and several button styles. Everything is customizable.
 - **Calm, clear look** – A landscape with your rotatable 3D skin figure in front of the sun, no flashing or flickering. In game, the Imperio lettering in chrome.
 - **Fast start** – Imperio prepares Minecraft in the background. Measured with 28 mods: 9.4 instead of 16.2 seconds to the main menu.
@@ -85,12 +85,6 @@ Imperio is a modern Minecraft launcher for Windows with its own in-game client. 
 <tr>
 <td align="center"><b>Key bindings as a keyboard</b></td>
 <td align="center"><b>Discover plugins in game</b></td>
-</tr>
-<tr>
-<td colspan="2" align="center"><img src="assets/effekte.jpg" alt="Glowing effects in game" width="50%"></td>
-</tr>
-<tr>
-<td colspan="2" align="center"><b>Effects: shockwave and wings</b></td>
 </tr>
 </table>
 
