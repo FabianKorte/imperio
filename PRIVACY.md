@@ -27,7 +27,7 @@ Imperio verbindet sich nur mit den Diensten, die zum Spielen nötig sind. Dabei 
 | GitHub (github.com, raw.githubusercontent.com) | Nach Updates für Imperio suchen; im Spiel die Plugin-Liste und Plugins laden, wenn du die Seite „Plugins“ öffnest |
 | imperio.fabiankorte.net | Offizielle Seite mit Download (leitet zu GitHub weiter) und Sperrliste laden. Es wird immer die ganze Liste geladen, dein Name oder Konto wird dabei **nicht** übertragen |
 | Minecraft-Server | nur die Server, die du selbst betrittst |
-| mc-heads.net | nur wenn du im Client „Discord › Dein Kopf“ einschaltest (Standard: aus): Discord lädt dort das Bild deines Minecraft-Kopfes; der Dienst erfährt dafür deinen Spielernamen |
+| imperio.fabiankorte.net | nur wenn du im Client „Discord › Dein Kopf“ einschaltest (Standard: aus): Discord lädt dort das Bild deines Minecraft-Kopfes. Übertragen wird nur die öffentliche Kennung deines Skins, kein Name |
 
 ## Im Spiel
 
@@ -87,7 +87,7 @@ Imperio only connects to the services needed to play. Each service technically s
 | GitHub (github.com, raw.githubusercontent.com) | Checking for Imperio updates; in game loading the plugin list and plugins when you open the "Plugins" page |
 | imperio.fabiankorte.net | Official site with the download (redirects to GitHub) and loading the block list. The whole list is always loaded, your name or account is **not** sent |
 | Minecraft servers | only the servers you join yourself |
-| mc-heads.net | only if you turn on "Discord › Your head" in the client (default: off): Discord loads the picture of your Minecraft head from there; the service learns your player name for that |
+| imperio.fabiankorte.net | only if you turn on "Discord › Your head" in the client (default: off): Discord loads the picture of your Minecraft head from there. Only the public ID of your skin is sent, no name |
 
 ## In game
 
