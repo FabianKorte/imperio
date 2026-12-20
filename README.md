@@ -29,6 +29,7 @@ Imperio ist ein moderner Minecraft-Launcher für Windows mit eigenem Client im S
 ## Funktionen
 
 - **Automatische Mod-Anpassung** – Beim Versionswechsel wird jeder Mod auf die passende Fassung gebracht, Abhängigkeiten inklusive. Kein Suchen und Austauschen von Hand mehr.
+- **Mods, die zusammenpassen** – Imperio prüft vor dem Start, welche Versionen deine Mods voneinander verlangen, und nimmt immer eine passende. Passt etwas nicht, steht es da, und „Beheben“ sucht die Lösung.
 - **Profile, Designs und Einstellungen teilen** – Ein ganzes Profil mit allen Mods, Ressourcenpaketen und Shadern als eine `.imperio`-Datei an Freunde schicken. Doppelklick, und Imperio richtet alles ein – Mods kommen frisch und geprüft von Modrinth. Im Spiel lassen sich Design und Einstellungen genauso speichern, laden und verschicken, das Design sogar als kurzer Code für Chat oder Discord.
 - **Mods, Ressourcenpakete & Shader über Modrinth** – Direkt im Launcher suchen und installieren. Ressourcenpakete werden beim Spielstart automatisch eingeschaltet.
 - **Imperio-Client im Spiel** – Ein übersichtliches Menü mit Reitern (rechte Umschalttaste): Anzeigen für FPS, Koordinaten, Tastenanzeige, Ping, Rüstung und mehr, Zoom, volle Helligkeit, Chat-Tabs mit bis zu 20 Filterregeln und Chat-Designs. Jede Einstellung ist erklärt und fein einstellbar.
