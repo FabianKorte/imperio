@@ -24,10 +24,21 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
+### resedit, pe-library
+MIT License
+
+Copyright (c) 2018 jet
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
 ## Erst beim Benutzen heruntergeladen (nicht mitgeliefert) / Downloaded on use (not bundled)
 
-Diese Programme lädt Imperio auf deinen Wunsch direkt von ihren offiziellen Quellen. Imperio verändert sie nicht.
-*Imperio downloads these directly from their official sources when you need them. Imperio does not modify them.*
+Diese Programme lädt Imperio auf deinen Wunsch direkt von ihren offiziellen Quellen. Imperio verändert sie nicht. Ausnahme: Zum Spielen legt Imperio neben Java eine Kopie des Java-Startprogramms mit eigenem Symbol an.
+*Imperio downloads these directly from their official sources when you need them. Imperio does not modify them. Exception: to play, Imperio puts a copy of the Java launcher with its own icon next to Java.*
 
 | Projekt / Project | Lizenz / License | Quelle / Source |
 | --- | --- | --- |
@@ -35,7 +46,6 @@ Diese Programme lädt Imperio auf deinen Wunsch direkt von ihren offiziellen Que
 | Fabric Loader | Apache License 2.0 | fabricmc.net |
 | Quilt Loader | Apache License 2.0 | quiltmc.org |
 | NeoForge | LGPL 2.1 | neoforged.net |
-| Prism Launcher | GPL 3.0 | github.com/PrismLauncher/PrismLauncher |
 | Mods von Modrinth / mods from Modrinth | jeweils eigene Lizenz / each its own license | modrinth.com |
 
 Minecraft ist eine Marke von Mojang bzw. Microsoft. Imperio ist kein offizielles Minecraft-Produkt und nicht von Mojang oder Microsoft genehmigt oder mit ihnen verbunden.

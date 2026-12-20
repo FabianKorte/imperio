@@ -9,7 +9,7 @@
 [Deutsch](README.md) · **English**
 
 [![Version](https://img.shields.io/github/v/release/FabianKorte/imperio?label=Version&color=e0182d&style=flat-square)](https://github.com/FabianKorte/imperio/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/FabianKorte/imperio/total?label=Downloads&color=e0182d&style=flat-square)](https://github.com/FabianKorte/imperio/releases)
+[![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fimperio.fabiankorte.net%2Fdownloads.json&style=flat-square)](https://github.com/FabianKorte/imperio/releases)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-e0182d?style=flat-square&logo=windows)
 ![Fabric](https://img.shields.io/badge/Mod%20loader-Fabric-e0182d?style=flat-square)
 [![License](https://img.shields.io/badge/License-proprietary-8b0000?style=flat-square)](LICENSE.txt)
@@ -35,6 +35,7 @@ Imperio is a modern Minecraft launcher for Windows with its own in-game client. 
 - **Custom textures in game** – Change hearts, hunger, totem, crosshair and any item right inside the game: paint, ready-made templates (e.g. hardcore hearts or apples instead of drumsticks) and filters for hue, saturation and brightness. Applies instantly, no resource pack and no reload.
 - **Skin editor** – Paint your own skin right on the 3D figure in the launcher, with overlay, mirroring and fill. Save it as a PNG or upload it to your Minecraft account.
 - **Custom sounds** – Make glass, ice and every other block quieter, mute them or replace them with your own sounds, without a restart.
+- **Key bindings as a keyboard** – Shows at a glance what every key does, including keys from your mods. Keys used twice light up yellow, and actions can be dragged onto another key.
 - **Plugins** – Discover, install and turn off extensions right in the game, no restart needed. For example a calculator, notes with to-do lists and command hotkeys. Your own work too.
 - **Hunger info** – Saturation, preview when eating, exhaustion and food values in the tooltip, each one switchable. With AppleSkin installed, Imperio shows nothing twice, and custom hunger images still work.
 - **"Now playing"** – The music from your PC (Spotify, browser …) in game, with cover, progress and buttons for pause and skip, in several designs.
@@ -45,6 +46,7 @@ Imperio is a modern Minecraft launcher for Windows with its own in-game client. 
 - **Fast start** – Imperio prepares Minecraft in the background. Measured with 28 mods: 9.4 instead of 16.2 seconds to the main menu.
 - **Performance & Java** – Graphics presets for more FPS, Java options applied automatically – each one explained – and vetted mods like Sodium for smoother play.
 - **Troubleshooting** – Explains crashes in plain language, names the mod involved and shows the log with a filter.
+- **Report a bug** – Right from the launcher or the game. Your name, chat and server addresses are removed first, and you see exactly what is sent.
 - **Privacy** – Servers can't read your mods or key binds and can't reach your home network. Adjustable per mod, no telemetry.
 - **Direct launch with multiple accounts** – Sign in with Microsoft once and play straight away – no detour through the official launcher. Add several Minecraft accounts and switch with one click.
 - **Automatic updates** – Imperio checks on its own and offers new versions with a single click.
@@ -53,26 +55,34 @@ Imperio is a modern Minecraft launcher for Windows with its own in-game client. 
 
 <div align="center">
 
-<img src="assets/launcher.jpg" alt="Launcher" width="85%">
+<img src="assets/launcher-en.jpg" alt="Launcher" width="85%">
 
 <br><br>
 
 <table>
 <tr>
-<td><img src="assets/designs.jpg" alt="30 themes, freely recolourable"></td>
-<td><img src="assets/ingame.jpg" alt="Main menu with the Imperio client"></td>
+<td><img src="assets/designs-en.jpg" alt="30 themes, freely recolourable"></td>
+<td><img src="assets/ingame-en.jpg" alt="Main menu with the Imperio client"></td>
 </tr>
 <tr>
 <td align="center"><b>30 themes – recolour freely</b></td>
 <td align="center"><b>Main menu in the Imperio look</b></td>
 </tr>
 <tr>
-<td><img src="assets/teilen-launcher.jpg" alt="Sharing a profile in the launcher"></td>
-<td><img src="assets/teilen-spiel.jpg" alt="Sharing theme and settings in game"></td>
+<td><img src="assets/teilen-launcher-en.jpg" alt="Sharing a profile in the launcher"></td>
+<td><img src="assets/teilen-spiel-en.jpg" alt="Sharing theme and settings in game"></td>
 </tr>
 <tr>
 <td align="center"><b>Share whole profiles as a file</b></td>
 <td align="center"><b>Save and send your theme and settings</b></td>
+</tr>
+<tr>
+<td><img src="assets/tasten-en.jpg" alt="Key bindings as a keyboard"></td>
+<td><img src="assets/plugins-en.jpg" alt="Discover plugins in game"></td>
+</tr>
+<tr>
+<td align="center"><b>Key bindings as a keyboard</b></td>
+<td align="center"><b>Discover plugins in game</b></td>
 </tr>
 </table>
 
@@ -110,7 +120,7 @@ Open-source components from other projects are under their own licenses: **[Thir
 
 ## Privacy
 
-Imperio collects no data about you and has no tracking. A server of its own only receives reports about cheaters and provides the block list. Details: **[Privacy policy](PRIVACY.md)**.
+Imperio collects no data about you and has no tracking. A server of its own receives reports about cheaters and bug reports that you send yourself, and provides the block list. Details: **[Privacy policy](PRIVACY.md)**.
 
 ## Notice
 

@@ -9,7 +9,7 @@
 **Deutsch** · [English](README.en.md)
 
 [![Version](https://img.shields.io/github/v/release/FabianKorte/imperio?label=Version&color=e0182d&style=flat-square)](https://github.com/FabianKorte/imperio/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/FabianKorte/imperio/total?label=Downloads&color=e0182d&style=flat-square)](https://github.com/FabianKorte/imperio/releases)
+[![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fimperio.fabiankorte.net%2Fdownloads.json&style=flat-square)](https://github.com/FabianKorte/imperio/releases)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-e0182d?style=flat-square&logo=windows)
 ![Fabric](https://img.shields.io/badge/Mod--Loader-Fabric-e0182d?style=flat-square)
 [![Lizenz](https://img.shields.io/badge/Lizenz-propriet%C3%A4r-8b0000?style=flat-square)](LICENSE.txt)
@@ -35,6 +35,7 @@ Imperio ist ein moderner Minecraft-Launcher für Windows mit eigenem Client im S
 - **Eigene Texturen im Spiel** – Herzen, Hunger, Totem, Fadenkreuz und jeden Gegenstand direkt im Spiel ändern: malen, fertige Vorlagen (z. B. Hardcore-Herzen oder Äpfel statt Keulen) und Filter für Farbton, Sättigung und Helligkeit. Wirkt sofort, ohne Ressourcenpaket und ohne Neuladen.
 - **Skin-Editor** – Den eigenen Skin im Launcher direkt auf der 3D-Figur bemalen, mit Überzug, Spiegeln und Füllen. Als PNG speichern oder ins Minecraft-Konto hochladen.
 - **Geräusche anpassen** – Glas, Eis und alle anderen Blöcke leiser machen, stummschalten oder durch eigene Geräusche ersetzen, ohne Neustart.
+- **Tastenbelegung als Tastatur** – Zeigt auf einen Blick, was auf welcher Taste liegt, auch von deinen Mods. Doppelt belegte Tasten leuchten gelb, Aktionen lassen sich auf eine andere Taste ziehen.
 - **Plugins** – Erweiterungen direkt im Spiel entdecken, installieren und abschalten, ohne Neustart. Zum Beispiel Rechner, Notizen mit To-do-Listen und Befehlstasten. Auch eigene.
 - **Hunger-Infos** – Sättigung, Vorschau beim Essen, Erschöpfung und Nährwerte im Tooltip, jedes einzeln schaltbar. Mit AppleSkin zeigt Imperio nichts doppelt, eigene Hungerbilder funktionieren trotzdem.
 - **„Läuft gerade“** – Die Musik von deinem PC (Spotify, Browser …) im Spiel, mit Cover, Fortschritt und Knöpfen für Pause und Weiter, in mehreren Designs.
@@ -45,6 +46,7 @@ Imperio ist ein moderner Minecraft-Launcher für Windows mit eigenem Client im S
 - **Schneller Start** – Imperio bereitet Minecraft im Hintergrund vor. Mit 28 Mods gemessen: 9,4 statt 16,2 Sekunden bis zum Hauptmenü.
 - **Leistung & Java** – Grafikstufen für mehr FPS, Java-Optionen automatisch einsetzen lassen – jede mit Erklärung – und geprüfte Mods wie Sodium für flüssigeres Spielen.
 - **Fehlersuche** – Erklärt Abstürze in Klartext, nennt die beteiligte Mod und zeigt das Protokoll mit Filter.
+- **Fehler melden** – Direkt im Launcher oder im Spiel. Name, Chat und Server-Adressen werden vorher entfernt, und du siehst genau, was gesendet wird.
 - **Datenschutz** – Server können deine Mods und Tastenbelegung nicht auslesen und nicht auf dein Heimnetz zugreifen. Pro Mod einstellbar, keine Telemetrie.
 - **Direktstart mit mehreren Konten** – Einmal mit Microsoft anmelden, direkt spielen – ohne Umweg über den offiziellen Launcher. Mehrere Minecraft-Konten lassen sich anmelden und mit einem Klick wechseln.
 - **Automatische Updates** – Imperio prüft von selbst und bietet neue Versionen mit einem Klick an.
@@ -73,6 +75,14 @@ Imperio ist ein moderner Minecraft-Launcher für Windows mit eigenem Client im S
 <tr>
 <td align="center"><b>Ganze Profile als Datei teilen</b></td>
 <td align="center"><b>Design und Einstellungen speichern und verschicken</b></td>
+</tr>
+<tr>
+<td><img src="assets/tasten.jpg" alt="Tastenbelegung als Tastatur"></td>
+<td><img src="assets/plugins.jpg" alt="Plugins im Spiel entdecken"></td>
+</tr>
+<tr>
+<td align="center"><b>Tastenbelegung als Tastatur</b></td>
+<td align="center"><b>Plugins im Spiel entdecken</b></td>
 </tr>
 </table>
 
@@ -110,7 +120,7 @@ Open-Source-Bausteine anderer Projekte stehen unter ihren eigenen Lizenzen: **[D
 
 ## Datenschutz
 
-Imperio sammelt keine Daten über dich und hat kein Tracking. Ein eigener Server nimmt nur Meldungen über Cheater an und liefert die Sperrliste. Alles Weitere: **[Datenschutzerklärung](PRIVACY.md)**.
+Imperio sammelt keine Daten über dich und hat kein Tracking. Ein eigener Server nimmt Meldungen über Cheater und Fehlerberichte an, die du selbst absendest, und liefert die Sperrliste. Alles Weitere: **[Datenschutzerklärung](PRIVACY.md)**.
 
 ## Hinweis
 
