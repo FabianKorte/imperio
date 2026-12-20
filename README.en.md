@@ -43,6 +43,7 @@ Imperio is a modern Minecraft launcher for Windows with its own in-game client. 
 - **Discord status** – Shows friends that you're playing Imperio. You choose what they see, with streamer mode.
 - **Glint and resource packs** – Custom patterns for the enchantment glint (e.g. End portal and Nether portal) and resource packs that load in the background – no loading screen.
 - **Effects in menus and launcher** – Floating embers, sparks on click, light that follows the mouse and smooth transitions. Nothing flashes, everything can be turned off, and it costs no FPS while playing.
+- **Custom interface sounds** – Soft, quiet tones when clicking, switching, changing pages and opening windows, the same in the launcher and in every in-game menu. Adjustable volume, all optional.
 - **30 themes, freely recolourable** – Recolour any theme with a slider, plus gradients and several button styles. Everything is customizable.
 - **Calm, clear look** – A landscape with your rotatable 3D skin figure in front of the sun, no flashing or flickering. In game, the Imperio lettering in chrome.
 - **Fast start** – Imperio prepares Minecraft in the background. Measured with 28 mods: 9.4 instead of 16.2 seconds to the main menu.
