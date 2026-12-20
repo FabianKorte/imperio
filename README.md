@@ -42,6 +42,7 @@ Imperio ist ein moderner Minecraft-Launcher für Windows mit eigenem Client im S
 - **„Läuft gerade“** – Die Musik von deinem PC (Spotify, Browser …) im Spiel, mit Cover, Fortschritt und Knöpfen für Pause und Weiter, in mehreren Designs.
 - **Discord-Status** – Zeigt Freunden, dass du Imperio spielst. Was sie sehen, stellst du selbst ein, mit Streamer-Modus.
 - **Schimmer und Ressourcenpakete** – Eigene Muster für den Verzauberungs-Glanz (z. B. Endportal und Netherportal) und Ressourcenpakete, die im Hintergrund laden – ohne Ladebildschirm.
+- **Effekte** – Leuchtende Treffer, Druckwellen bei einem Sieg, Spuren, Flügel, Heiligenschein und mehr in acht Farbwelten. Nur du siehst sie, nichts blitzt, und bei wenig FPS werden sie von selbst weniger.
 - **30 Designs, frei einfärbbar** – Jedes Design lässt sich mit einem Regler beliebig umfärben, dazu Farbverläufe und verschiedene Knopfstile. Alles anpassbar.
 - **Ruhiger, klarer Look** – Startseite mit Landschaft und deiner drehbaren 3D-Skin-Figur vor der Sonne, ohne Blitzen und Flackern. Im Spiel der Imperio-Schriftzug in Chrom.
 - **Schneller Start** – Imperio bereitet Minecraft im Hintergrund vor. Mit 28 Mods gemessen: 9,4 statt 16,2 Sekunden bis zum Hauptmenü.
@@ -84,6 +85,12 @@ Imperio ist ein moderner Minecraft-Launcher für Windows mit eigenem Client im S
 <tr>
 <td align="center"><b>Tastenbelegung als Tastatur</b></td>
 <td align="center"><b>Plugins im Spiel entdecken</b></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><img src="assets/effekte.jpg" alt="Leuchtende Effekte im Spiel" width="50%"></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><b>Effekte: Druckwelle und Flügel</b></td>
 </tr>
 </table>
 
