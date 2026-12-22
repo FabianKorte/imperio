@@ -33,6 +33,7 @@ Imperio is a modern Minecraft launcher for Windows with its own in-game client. 
 - **Share profiles, themes and settings** – Send a whole profile with all mods, resource packs and shaders to friends as a single `.imperio` file. Double-click it and Imperio sets everything up – mods come fresh and verified from Modrinth. In game, your theme and settings can be saved, loaded and sent the same way, the theme even as a short code for chat or Discord.
 - **Mods, resource packs & shaders via Modrinth** – Search and install right inside the launcher. Resource packs are enabled automatically when the game starts.
 - **In-game Imperio client** – A clear menu with tabs (right Shift): displays for FPS, coordinates, keystrokes, ping, armour and more, zoom, full brightness, chat tabs with up to 20 filter rules and chat designs. Every setting is explained and finely adjustable.
+- **Distant terrain to the horizon** – Imperio Hyperspeed computes the landscape far beyond the render distance from the world seed: mountains, valleys and oceans up to 32 km away, without loading chunks. For Minecraft 26.3, works with Sodium, Iris and shader packs such as Complementary, Rethinking Voxels, BSL and Photon. Turn it on under Options › Distant terrain.
 - **Custom textures in game** – Change hearts, hunger, totem, crosshair and any item right inside the game: paint, ready-made templates (e.g. hardcore hearts or apples instead of drumsticks) and filters for hue, saturation and brightness. Applies instantly, no resource pack and no reload.
 - **Skin editor** – Paint your own skin right on the 3D figure in the launcher, with overlay, mirroring and fill. Save it as a PNG or upload it to your Minecraft account.
 - **Custom sounds** – Make glass, ice and every other block quieter, mute them or replace them with your own sounds, without a restart.
@@ -43,7 +44,6 @@ Imperio is a modern Minecraft launcher for Windows with its own in-game client. 
 - **Discord status** – Shows friends that you're playing Imperio. You choose what they see, with streamer mode.
 - **Glint and resource packs** – Custom patterns for the enchantment glint (e.g. End portal and Nether portal) and resource packs that load in the background – no loading screen.
 - **Effects in menus and launcher** – Floating embers, sparks on click, light that follows the mouse and smooth transitions. Nothing flashes, everything can be turned off, and it costs no FPS while playing.
-- **Custom interface sounds** – Quiet recordings of real switches and buttons when clicking, switching, changing pages and opening windows, the same in the launcher and in every in-game menu. Adjustable volume, all optional.
 - **30 themes, freely recolourable** – Recolour any theme with a slider, plus gradients and several button styles. Everything is customizable.
 - **Calm, clear look** – A landscape with your rotatable 3D skin figure in front of the sun, no flashing or flickering. In game, the Imperio lettering in chrome.
 - **Fast start** – Imperio prepares Minecraft in the background. Measured with 28 mods: 9.4 instead of 16.2 seconds to the main menu.
