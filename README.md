@@ -33,6 +33,7 @@ Imperio ist ein moderner Minecraft-Launcher für Windows mit eigenem Client im S
 - **Profile, Designs und Einstellungen teilen** – Ein ganzes Profil mit allen Mods, Ressourcenpaketen und Shadern als eine `.imperio`-Datei an Freunde schicken. Doppelklick, und Imperio richtet alles ein – Mods kommen frisch und geprüft von Modrinth. Im Spiel lassen sich Design und Einstellungen genauso speichern, laden und verschicken, das Design sogar als kurzer Code für Chat oder Discord.
 - **Mods, Ressourcenpakete & Shader über Modrinth** – Direkt im Launcher suchen und installieren. Ressourcenpakete werden beim Spielstart automatisch eingeschaltet.
 - **Imperio-Client im Spiel** – Ein übersichtliches Menü mit Reitern (rechte Umschalttaste): Anzeigen für FPS, Koordinaten, Tastenanzeige, Ping, Rüstung und mehr, Zoom, volle Helligkeit, Chat-Tabs mit bis zu 20 Filterregeln und Chat-Designs. Jede Einstellung ist erklärt und fein einstellbar.
+- **Fernsicht bis zum Horizont** – Imperio Hyperspeed berechnet die Landschaft weit hinter der Sichtweite aus dem Welt-Seed: Berge, Täler und Meere bis zu 32 km weit, ohne dass Chunks geladen werden. Für Minecraft 26.3, läuft mit Sodium, Iris und Shaderpacks wie Complementary, Rethinking Voxels, BSL und Photon. Einschalten unter Optionen › Fernsicht.
 - **Eigene Texturen im Spiel** – Herzen, Hunger, Totem, Fadenkreuz und jeden Gegenstand direkt im Spiel ändern: malen, fertige Vorlagen (z. B. Hardcore-Herzen oder Äpfel statt Keulen) und Filter für Farbton, Sättigung und Helligkeit. Wirkt sofort, ohne Ressourcenpaket und ohne Neuladen.
 - **Skin-Editor** – Den eigenen Skin im Launcher direkt auf der 3D-Figur bemalen, mit Überzug, Spiegeln und Füllen. Als PNG speichern oder ins Minecraft-Konto hochladen.
 - **Geräusche anpassen** – Glas, Eis und alle anderen Blöcke leiser machen, stummschalten oder durch eigene Geräusche ersetzen, ohne Neustart.
@@ -43,7 +44,6 @@ Imperio ist ein moderner Minecraft-Launcher für Windows mit eigenem Client im S
 - **Discord-Status** – Zeigt Freunden, dass du Imperio spielst. Was sie sehen, stellst du selbst ein, mit Streamer-Modus.
 - **Schimmer und Ressourcenpakete** – Eigene Muster für den Verzauberungs-Glanz (z. B. Endportal und Netherportal) und Ressourcenpakete, die im Hintergrund laden – ohne Ladebildschirm.
 - **Effekte in Menüs und Launcher** – Schwebende Glut, Funken beim Klicken, Licht, das der Maus folgt, und weiche Übergänge. Nichts blitzt, alles ist abschaltbar, und beim Spielen kostet es keine FPS.
-- **Eigene Klänge** – Leise, echte Schalter und Tasten beim Klicken, Umschalten, Blättern und Öffnen, im Launcher und in allen Menüs im Spiel gleich. Lautstärke einstellbar, alles abschaltbar.
 - **30 Designs, frei einfärbbar** – Jedes Design lässt sich mit einem Regler beliebig umfärben, dazu Farbverläufe und verschiedene Knopfstile. Alles anpassbar.
 - **Ruhiger, klarer Look** – Startseite mit Landschaft und deiner drehbaren 3D-Skin-Figur vor der Sonne, ohne Blitzen und Flackern. Im Spiel der Imperio-Schriftzug in Chrom.
 - **Schneller Start** – Imperio bereitet Minecraft im Hintergrund vor. Mit 28 Mods gemessen: 9,4 statt 16,2 Sekunden bis zum Hauptmenü.
