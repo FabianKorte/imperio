@@ -8,8 +8,8 @@
 
 [Deutsch](README.md) · **English**
 
-[![Version](https://img.shields.io/github/v/release/FabianKorte/imperio?label=Version&color=e0182d&style=flat-square)](https://github.com/FabianKorte/imperio/releases/latest)
-[![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fimperio.fabiankorte.net%2Fdownloads.json&style=flat-square)](https://github.com/FabianKorte/imperio/releases)
+[![Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fimperio.fabiankorte.net%2Fupdates%2Flatest.json&query=%24.version&label=Version&color=e0182d&style=flat-square)](https://imperio.fabiankorte.net)
+[![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fimperio.fabiankorte.net%2Fdownloads.json&style=flat-square)](https://imperio.fabiankorte.net)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-e0182d?style=flat-square&logo=windows)
 ![Fabric](https://img.shields.io/badge/Mod%20loader-Fabric-e0182d?style=flat-square)
 [![License](https://img.shields.io/badge/License-proprietary-8b0000?style=flat-square)](LICENSE.txt)
