@@ -2,7 +2,7 @@
 
 *English version below.*
 
-Stand: 20. Dezember 2026
+Stand: 23. Dezember 2026
 
 Imperio ist ein kostenloser Minecraft-Launcher mit eigenem Client. Imperio sammelt keine Daten über dich, hat keine eigene Analyse, keine Werbung und kein Tracking. Was Imperio speichert, bleibt auf deinem PC. Ein eigener Server nimmt Meldungen über Cheater und deine Fehlerberichte an und liefert die Sperrliste (siehe unten).
 
@@ -24,8 +24,8 @@ Imperio verbindet sich nur mit den Diensten, die zum Spielen nötig sind. Dabei 
 | Mojang / Minecraft (minecraftservices.com, mojang.com, minecraft.net) | Spielbesitz prüfen, Profil und Skin, Spieldateien laden |
 | Modrinth (modrinth.com) | Mods suchen und herunterladen, Bilder anzeigen |
 | Fabric, Quilt, NeoForge | Mod-Loader herunterladen |
-| GitHub (github.com, raw.githubusercontent.com) | Nach Updates für Imperio suchen; im Spiel die Plugin-Liste und Plugins laden, wenn du die Seite „Plugins“ öffnest |
-| imperio.fabiankorte.net | Offizielle Seite mit Download (leitet zu GitHub weiter) und Sperrliste laden. Es wird immer die ganze Liste geladen, dein Name oder Konto wird dabei **nicht** übertragen. Fehlerberichte nur, wenn du auf „Absenden“ klickst |
+| GitHub (raw.githubusercontent.com) | Im Spiel die Plugin-Liste und Plugins laden, wenn du die Seite „Plugins“ öffnest |
+| imperio.fabiankorte.net | Offizielle Seite mit Download, nach Updates für Imperio suchen und sie laden, Sperrliste laden. Downloads werden nur gezählt, ohne IP-Adresse oder andere Angaben. Es wird immer die ganze Liste geladen, dein Name oder Konto wird dabei **nicht** übertragen. Fehlerberichte nur, wenn du auf „Absenden“ klickst |
 | Minecraft-Server | nur die Server, die du selbst betrittst |
 | imperio.fabiankorte.net | nur wenn du im Client „Discord › Dein Kopf“ einschaltest (Standard: aus): Discord lädt dort das Bild deines Minecraft-Kopfes. Übertragen wird nur die öffentliche Kennung deines Skins, kein Name |
 
@@ -72,7 +72,7 @@ Imperio ist kein offizielles Minecraft-Produkt und nicht von Mojang oder Microso
 
 # Privacy – Imperio
 
-Last updated: December 20, 2026
+Last updated: December 23, 2026
 
 Imperio is a free Minecraft launcher with its own client. Imperio does not collect data about you and has no analytics, no ads and no tracking. What Imperio stores stays on your PC. A server of its own receives reports about cheaters and your bug reports, and provides the block list (see below).
 
@@ -94,8 +94,8 @@ Imperio only connects to the services needed to play. Each service technically s
 | Mojang / Minecraft (minecraftservices.com, mojang.com, minecraft.net) | Checking game ownership, profile and skin, downloading game files |
 | Modrinth (modrinth.com) | Searching and downloading mods, showing images |
 | Fabric, Quilt, NeoForge | Downloading mod loaders |
-| GitHub (github.com, raw.githubusercontent.com) | Checking for Imperio updates; in game loading the plugin list and plugins when you open the "Plugins" page |
-| imperio.fabiankorte.net | Official site with the download (redirects to GitHub) and loading the block list. The whole list is always loaded, your name or account is **not** sent. Bug reports only when you click "Send" |
+| GitHub (raw.githubusercontent.com) | In game loading the plugin list and plugins when you open the "Plugins" page |
+| imperio.fabiankorte.net | Official site with the download, checking for and loading Imperio updates, loading the block list. Downloads are only counted, without IP address or other details. The whole list is always loaded, your name or account is **not** sent. Bug reports only when you click "Send" |
 | Minecraft servers | only the servers you join yourself |
 | imperio.fabiankorte.net | only if you turn on "Discord › Your head" in the client (default: off): Discord loads the picture of your Minecraft head from there. Only the public ID of your skin is sent, no name |
 
