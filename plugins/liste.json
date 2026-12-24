@@ -35,18 +35,19 @@
     {
       "id": "rechner",
       "name": "Taschenrechner",
-      "version": "1.0",
+      "version": "1.1",
       "author": "Imperio",
-      "description": "Rechnet im Chat mit =64*27 oder im Fenster mit .rechner. Zeigt auch Stacks und Kisten",
-      "description_en": "Calculates in chat with =64*27 or in a window with .calc. Also shows stacks and chests",
-      "api": 2,
+      "description": "Rechnet im Chat mit =64*27 oder im Fenster mit .rechner. Auf Wunsch angeheftet im Inventar, am Chat oder im Spielbild",
+      "description_en": "Calculates in chat with =64*27 or in a window with .calc. Can be pinned to the inventory, the chat or the screen",
+      "api": 3,
       "minecraft": [
         "26.2",
         "26.3",
-        "26.4"
+        "26.4",
+        "26.4.1"
       ],
-      "file": "rechner-1.0.jar",
-      "sha256": "82556dfb82cc38fbb14a4e868785b7fccfdf05c8f5023bc5b278bb526471484b"
+      "file": "rechner-1.1.jar",
+      "sha256": "d70884e8db0eda585255d3b4a664b2d5c2ac1391deead75eb2186ab0268276a6"
     },
     {
       "id": "tasten",
