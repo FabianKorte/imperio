@@ -41,7 +41,7 @@ Imperio darf nicht verwendet werden, um andere Spieler, Server oder Dienste zu b
 
 1. Bei jedem Verstoß gegen diesen Vertrag erlischt dein Recht zur Nutzung von Imperio **sofort und automatisch**, ohne Mahnung oder Mitteilung. Du musst Imperio dann löschen.
 2. Der Urheber kann dir die Nutzung von Imperio, von Updates und jede Unterstützung dauerhaft verweigern.
-3. Server-Betreiber können Verstöße melden. Der Urheber prüft jede Meldung selbst und kann danach dein Minecraft-Konto auf Zeit oder dauerhaft für Imperio sperren. Der Grund wird dir beim Start angezeigt. Die Sperre gilt nur für Imperio, nicht für Minecraft. Hältst du sie für falsch, kannst du über die Projektseite auf GitHub widersprechen.
+3. Server-Betreiber können Verstöße melden. Der Urheber prüft jede Meldung selbst und kann danach dein Minecraft-Konto auf Zeit oder dauerhaft für Imperio sperren. Der Grund wird dir beim Start angezeigt. Die Sperre gilt nur für Imperio, nicht für Minecraft. Hältst du sie für falsch, kannst du über die Adresse im Impressum (https://fabiankorte.net/impressum) widersprechen.
 4. Das Umgehen einer Sperre ist verboten.
 5. Server-Betreiber dürfen Verstöße nach ihren eigenen Regeln ahnden (z. B. durch Kick oder Bann). Imperio schützt dich davor nicht und hilft nicht beim Umgehen solcher Maßnahmen.
 6. Für Strafen, Sperren, verlorene Konten, Gegenstände oder Spielstände, die aus einem Verstoß entstehen, übernimmt der Urheber keinerlei Haftung.
@@ -53,7 +53,7 @@ Dass eine Funktion in Imperio enthalten ist, bedeutet **nicht**, dass sie auf je
 
 ## 7. Melden von Missbrauch und Fehlern
 
-Findest du eine Funktion, mit der sich Imperio zum Cheaten missbrauchen lässt, oder einen Fehler, der einen unfairen Vorteil verschafft, darfst du ihn nicht ausnutzen und nicht weitergeben. Melde ihn stattdessen über die Seite von Imperio auf GitHub (Bereich „Issues“), ohne Anleitung zum Ausnutzen.
+Findest du eine Funktion, mit der sich Imperio zum Cheaten missbrauchen lässt, oder einen Fehler, der einen unfairen Vorteil verschafft, darfst du ihn nicht ausnutzen und nicht weitergeben. Melde ihn stattdessen über „Fehler melden“ in Imperio oder die Adresse im Impressum (https://fabiankorte.net/impressum), ohne Anleitung zum Ausnutzen.
 
 ## 8. Änderungen dieses Vertrags
 
